@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="492" viewBox="0 0 840 492" role="img">
+  <title>Upstream engineering: Linux 8, TF-A 3, OP-TEE 3, Zephyr 1 merged fixes.</title>
+  <style>
+    .card{fill:#f1f6f8;stroke:#c5d7df}.inset{fill:#ffffff;stroke:#c5d7df}.accent{fill:#087e5b}.trace{fill:none;stroke:#087e5b;stroke-width:2}.rule{stroke:#c5d7df}
+    text{font-family:Arial,Helvetica,sans-serif;fill:#172d3e}.label{font:600 16px Consolas,monospace;fill:#4b6575}.count{font-size:30px;font-weight:700}.body{font-size:18px}.muted{font-size:18px;fill:#4b6575}.mono{font:16px Consolas,monospace;fill:#087e5b}
+  </style>
+  <g>
+    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
+    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">LINUX KERNEL</text>
+    <text class="count" x="22" y="76">8 merged commits</text>
+    <text class="body" x="22" y="106">Memory safety. Kernel correctness.</text>
+    <rect class="inset" x="22" y="126" width="82" height="36" rx="5"/><text class="mono" x="42" y="150">KVM</text>
+    <rect class="inset" x="116" y="126" width="82" height="36" rx="5"/><text class="mono" x="136" y="150">DRM</text>
+    <rect class="inset" x="210" y="126" width="82" height="36" rx="5"/><text class="mono" x="230" y="150">NFC</text>
+    <rect class="inset" x="304" y="126" width="82" height="36" rx="5"/><text class="mono" x="320" y="150">RUST</text>
+    <text class="muted" x="22" y="196">KVM / AMD SEV · DRM / DisplayPort</text>
+    <text class="muted" x="22" y="221">V3D · NFC · Rust synchronization</text>
+  </g>
+  <g transform="translate(430 0)">
+    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
+    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">ARM TRUSTED FIRMWARE</text>
+    <text class="count" x="22" y="76">3 merged fixes</text>
+    <text class="body" x="22" y="106">Checks at the firmware boundary.</text>
+    <rect class="inset" x="28" y="128" width="38" height="32" rx="4"/>
+    <path class="trace" d="M22 136h6m-6 16h6m38-16h6m-6 16h6M38 122v6m16-6v6m-16 32v6m16-6v6M72 144h24m134 0h30"/>
+    <rect class="inset" x="96" y="126" width="134" height="36" rx="5"/>
+    <text class="mono" x="114" y="150">EL3 / TF-A</text><text class="mono" x="270" y="150">VALIDATE</text>
+    <text class="muted" x="22" y="196">IPI bounds · Caller security flags</text>
+    <text class="muted" x="22" y="221">RMM / LFA failure handling</text>
+  </g>
+  <g transform="translate(0 256)">
+    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
+    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">OP-TEE</text>
+    <text class="count" x="22" y="76">3 merged fixes</text>
+    <text class="body" x="22" y="106">Validation in trusted execution.</text>
+    <rect class="inset" x="22" y="126" width="106" height="36" rx="5"/><text class="mono" x="50" y="150">INPUT</text>
+    <rect class="inset" x="151" y="126" width="106" height="36" rx="5"/><text class="mono" x="179" y="150">CHECK</text>
+    <rect class="inset" x="280" y="126" width="106" height="36" rx="5"/><text class="mono" x="299" y="150">SERVICE</text>
+    <path class="trace" d="M128 144h23m106 0h23"/>
+    <text class="muted" x="22" y="196">TA buffer checks · Pseudo-TA errors</text>
+    <text class="muted" x="22" y="221">Device-tree provider-cell bounds</text>
+  </g>
+  <g transform="translate(430 256)">
+    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
+    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">ZEPHYR RTOS</text>
+    <text class="count" x="22" y="76">1 merged fix</text>
+    <text class="body" x="22" y="106">Getting time right.</text>
+    <path class="rule" d="M22 160h364m-334-7v14m40-14v14m40-14v14m40-14v14m40-14v14m40-14v14m40-14v14m40-14v14"/>
+    <path class="trace" d="M22 152h70v-26h78v26h116v-26h100"/>
+    <text class="muted" x="22" y="196">POSIX absolute-timer reference time</text>
+    <text class="muted" x="22" y="221">Plus separately credited CVE research</text>
+  </g>
+</svg>

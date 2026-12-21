@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="872" viewBox="0 0 360 872" role="img">
+  <title>Linux 8 merged commits, TF-A 3 merged fixes, OP-TEE 3 merged fixes, Zephyr 1 merged fix.</title>
+  <style>
+    .card{fill:#f1f6f8;stroke:#c5d7df}.trace{stroke:#087e5b;stroke-width:3}
+    text{font-family:Arial,Helvetica,sans-serif;fill:#172d3e}.label{font-size:18px;font-weight:700;fill:#087e5b}.count{font-size:30px;font-weight:700}.body{font-size:18px}.muted{font-size:18px;fill:#4b6575}
+  </style>
+  <g>
+    <rect class="card" x=".5" y=".5" width="359" height="205" rx="12"/>
+    <path class="trace" d="M20 28h20"/><text class="label" x="50" y="34">LINUX KERNEL</text>
+    <text class="count" x="20" y="78">8 merged commits</text>
+    <text class="body" x="20" y="112">Memory safety. Kernel correctness.</text>
+    <text class="muted" x="20" y="152">KVM / AMD SEV · DRM / DisplayPort</text>
+    <text class="muted" x="20" y="181">V3D · NFC · Rust synchronization</text>
+  </g>
+  <g transform="translate(0 222)">
+    <rect class="card" x=".5" y=".5" width="359" height="205" rx="12"/>
+    <path class="trace" d="M20 28h20"/><text class="label" x="50" y="34">ARM TRUSTED FIRMWARE</text>
+    <text class="count" x="20" y="78">3 merged fixes</text>
+    <text class="body" x="20" y="112">Checks at the firmware boundary.</text>
+    <text class="muted" x="20" y="152">IPI bounds · Caller security flags</text>
+    <text class="muted" x="20" y="181">RMM / LFA failure handling</text>
+  </g>
+  <g transform="translate(0 444)">
+    <rect class="card" x=".5" y=".5" width="359" height="205" rx="12"/>
+    <path class="trace" d="M20 28h20"/><text class="label" x="50" y="34">OP-TEE</text>
+    <text class="count" x="20" y="78">3 merged fixes</text>
+    <text class="body" x="20" y="112">Validation in trusted execution.</text>
+    <text class="muted" x="20" y="152">TA buffer checks · Pseudo-TA errors</text>
+    <text class="muted" x="20" y="181">Device-tree provider-cell bounds</text>
+  </g>
+  <g transform="translate(0 666)">
+    <rect class="card" x=".5" y=".5" width="359" height="205" rx="12"/>
+    <path class="trace" d="M20 28h20"/><text class="label" x="50" y="34">ZEPHYR RTOS</text>
+    <text class="count" x="20" y="78">1 merged fix</text>
+    <text class="body" x="20" y="112">POSIX absolute-timer correction.</text>
+    <text class="muted" x="20" y="152">Correct timer reference time.</text>
+    <text class="muted" x="20" y="181">Separately credited CVE research.</text>
+  </g>
+</svg>

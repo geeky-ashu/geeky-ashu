@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="372" viewBox="0 0 840 372" role="img">
+  <title>Personal projects: Custom Bootloader, Task Schedulers, DMA Programming and RS-485 Peer-to-Peer.</title>
+  <style>
+    .card{fill:#f1f6f8;stroke:#c5d7df}.icon{fill:none;stroke:#087e5b;stroke-width:2}
+    text{font-family:Arial,Helvetica,sans-serif;fill:#172d3e}.label{font:600 16px Consolas,monospace;fill:#087e5b}.name{font-size:28px;font-weight:700}.body{font-size:18px;fill:#4b6575}
+  </style>
+  <g>
+    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
+    <text class="label" x="22" y="34">01 / BOOT</text>
+    <rect class="icon" x="330" y="22" width="48" height="48" rx="6"/><rect class="icon" x="342" y="34" width="24" height="24" rx="3"/>
+    <path class="icon" d="M324 34h6m-6 12h6m-6 12h6m48-24h6m-6 12h6m-6 12h6M342 16v6m12-6v6m12-6v6m-24 48v6m12-6v6m12-6v6"/>
+    <text class="name" x="22" y="114">Custom Bootloader</text>
+    <text class="body" x="22" y="148">Arm Cortex-M · Bare-metal firmware</text>
+  </g>
+  <g transform="translate(430 0)">
+    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
+    <text class="label" x="22" y="34">02 / SCHEDULING</text>
+    <rect class="icon" x="316" y="26" width="28" height="12" rx="2"/><rect class="icon" x="336" y="46" width="28" height="12" rx="2"/><rect class="icon" x="356" y="66" width="28" height="12" rx="2"/>
+    <text class="name" x="22" y="114">Task Schedulers</text>
+    <text class="body" x="22" y="148">Cooperative · Timer-based periodic</text>
+  </g>
+  <g transform="translate(0 196)">
+    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
+    <text class="label" x="22" y="34">03 / DATA MOVEMENT</text>
+    <rect class="icon" x="312" y="26" width="20" height="46" rx="3"/><rect class="icon" x="366" y="26" width="20" height="46" rx="3"/><path class="icon" d="M338 49h22m-8-8 8 8-8 8"/>
+    <text class="name" x="22" y="114">DMA Programming</text>
+    <text class="body" x="22" y="148">DMA controller experiments in C</text>
+  </g>
+  <g transform="translate(430 196)">
+    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
+    <text class="label" x="22" y="34">04 / COMMUNICATION</text>
+    <rect class="icon" x="318" y="24" width="14" height="48" rx="3"/><rect class="icon" x="370" y="24" width="14" height="48" rx="3"/><path class="icon" d="M332 38h38m-38 20h38"/>
+    <text class="name" x="22" y="114">RS-485 Peer-to-Peer</text>
+    <text class="body" x="22" y="148">Communication between embedded nodes</text>
+  </g>
+</svg>

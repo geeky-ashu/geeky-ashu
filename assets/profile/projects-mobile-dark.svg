@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="752" viewBox="0 0 360 752" role="img">
+  <title>Arm Cortex-M bootloader, cooperative and periodic schedulers, DMA experiments and RS-485 communication.</title>
+  <style>
+    .card{fill:#111b24;stroke:#2c404e}.icon{fill:none;stroke:#69d9af;stroke-width:2}
+    text{font-family:Arial,Helvetica,sans-serif;fill:#ecf4f7}.label{font-size:18px;font-weight:700;fill:#69d9af}.name{font-size:28px;font-weight:700}.body{font-size:18px;fill:#a1b3c2}
+  </style>
+  <g>
+    <rect class="card" x=".5" y=".5" width="359" height="175" rx="12"/>
+    <text class="label" x="20" y="34">01 / BOOT</text><rect class="icon" x="306" y="18" width="32" height="32" rx="5"/><rect class="icon" x="316" y="28" width="12" height="12"/>
+    <text class="name" x="20" y="91">Custom Bootloader</text>
+    <text class="body" x="20" y="125">Arm Cortex-M.</text><text class="body" x="20" y="153">Bare-metal firmware.</text>
+  </g>
+  <g transform="translate(0 192)">
+    <rect class="card" x=".5" y=".5" width="359" height="175" rx="12"/>
+    <text class="label" x="20" y="34">02 / SCHEDULING</text><path class="icon" d="M294 22h20v8h-20zm12 12h20v8h-20zm12 12h20v8h-20z"/>
+    <text class="name" x="20" y="91">Task Schedulers</text>
+    <text class="body" x="20" y="125">Cooperative scheduling.</text><text class="body" x="20" y="153">Timer-based periodic tasks.</text>
+  </g>
+  <g transform="translate(0 384)">
+    <rect class="card" x=".5" y=".5" width="359" height="175" rx="12"/>
+    <text class="label" x="20" y="34">03 / DATA MOVEMENT</text><path class="icon" d="M302 30h34m-8-8 8 8-8 8"/>
+    <text class="name" x="20" y="91">DMA Programming</text>
+    <text class="body" x="20" y="125">DMA controller experiments.</text><text class="body" x="20" y="153">Written in C.</text>
+  </g>
+  <g transform="translate(0 576)">
+    <rect class="card" x=".5" y=".5" width="359" height="175" rx="12"/>
+    <text class="label" x="20" y="34">04 / COMMUNICATION</text><path class="icon" d="M302 18v28m34-28v28m-34-21h34m-34 14h34"/>
+    <text class="name" x="20" y="91">RS-485 Peer-to-Peer</text>
+    <text class="body" x="20" y="125">Communication between</text><text class="body" x="20" y="153">embedded nodes.</text>
+  </g>
+</svg>

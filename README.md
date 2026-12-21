@@ -1,9 +1,14 @@
 <img align="left" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2000&pause=500&color=39D353&background=0D1117FF&multiline=true&repeat=true&width=380&height=240&lines=%24+.%2Fashutosh+--init;%5B%23%23%23%23......%5D+40%25++booting...;%5B%23%23%23%23%23%23%23%23..%5D+80%25++booting...;%5B%23%23%23%23%23%23%23%23%23%23%5D+100%25+ready;%3E+bootloader+%3A+u-boot+custom++%5BOK%5D;%3E+kernel+++++%3A+linux+5.x++++++%5BOK%5D;%3E+drv-core+++%3A+subsys+init++++%5BOK%5D;%3E+drivers++++%3A+spi+i2c+uart+++%5BOK%5D;%3E+yocto%2Fbsp++%3A+rootfs+ready+++%5BOK%5D;%24+%E2%96%88" width="380" alt="ashutosh-init"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/identity-dark.svg">
-  <img src="assets/profile/identity-light.svg" width="300" alt="Ashutosh Desai. Firmware and systems engineer. Close to hardware. Contributing upstream. 7+ years shipping production firmware. Arm, Linux, RTOS and platform security.">
-</picture>
+# Ashutosh Desai
+
+**Firmware & Systems Engineer**
+
+7+ years shipping production firmware.
+
+Arm · Linux · RTOS · Platform security
+
+**Close to hardware. Contributing upstream.**
 
 <br clear="all">
 
@@ -18,25 +23,15 @@ I build bootloaders, bring up boards, and debug the places where hardware meets 
 Selected work improving correctness and robustness in established systems projects:
 
 <p>
-<a href="https://github.com/torvalds/linux/commit/55bd5e685bda455b9b50c835f8c8442d52a344a3"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/linux-dark.svg">
-  <img src="assets/profile/linux-light.svg" width="340" alt="Linux kernel: 8 merged commits. Memory safety and kernel correctness across KVM/AMD SEV, DRM/DisplayPort, V3D, NFC and Rust synchronization.">
-</picture></a>
-<a href="https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49795"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/tfa-dark.svg">
-  <img src="assets/profile/tfa-light.svg" width="340" alt="Arm Trusted Firmware: 3 merged fixes. IPI bounds, caller security flags, RMM initialization and LFA error handling.">
-</picture></a>
+<picture>
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/upstream-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/upstream-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/upstream-dark.svg">
+  <img src="assets/profile/upstream-light.svg" width="100%" alt="Upstream engineering: Linux kernel, 8 merged commits; Arm Trusted Firmware, 3 merged fixes; OP-TEE, 3 merged fixes; Zephyr RTOS, 1 merged fix.">
+</picture>
 </p>
-<p>
-<a href="https://github.com/OP-TEE/optee_os/pull/7774"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/optee-dark.svg">
-  <img src="assets/profile/optee-light.svg" width="340" alt="OP-TEE: 3 merged fixes. Trusted-application buffer validation, pseudo-TA parameter handling and device-tree bounds.">
-</picture></a>
-<a href="https://github.com/zephyrproject-rtos/zephyr/pull/108357"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/zephyr-dark.svg">
-  <img src="assets/profile/zephyr-light.svg" width="340" alt="Zephyr RTOS: 1 merged POSIX absolute-timer reference-time fix, plus separately credited CVE research.">
-</picture></a>
-</p>
+
+**Selected fixes:** [Linux](https://github.com/torvalds/linux/commit/55bd5e685bda455b9b50c835f8c8442d52a344a3) · [TF-A](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49795) · [OP-TEE](https://github.com/OP-TEE/optee_os/pull/7774) · [Zephyr](https://github.com/zephyrproject-rtos/zephyr/pull/108357)
 
 <details>
 <summary><strong>Explore all 15 merged fixes and additional contributions</strong></summary>
@@ -80,10 +75,10 @@ Selected work improving correctness and robustness in established systems projec
 
 <p>
 <a href="https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-9x5j-h3rh-x579"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/security-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/security-mobile-light.svg">
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/security-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/security-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/security-dark.svg">
-  <img src="assets/profile/security-light.svg" width="840" alt="CVE-2026-10667. High-severity Zephyr kernel use-after-free. Credited reporter: geeky-ashu.">
+  <img src="assets/profile/security-light.svg" width="100%" alt="CVE-2026-10667. High-severity Zephyr kernel use-after-free. Credited reporter: geeky-ashu.">
 </picture></a>
 </p>
 
@@ -106,26 +101,15 @@ Both reports are open as of December 20, 2026.
 Hands-on explorations of boot, scheduling and hardware interfaces.
 
 <p>
-<a href="https://github.com/geeky-ashu/Custom_Bootloader"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/bootloader-dark.svg">
-  <img src="assets/profile/bootloader-light.svg" width="340" alt="Custom Bootloader. Bare-metal bootloader for Arm Cortex-M.">
-</picture></a>
-<a href="https://github.com/geeky-ashu/Coperative-Scheduler"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/schedulers-dark.svg">
-  <img src="assets/profile/schedulers-light.svg" width="340" alt="Task schedulers. Cooperative scheduling without an OS and timer-based periodic scheduling.">
-</picture></a>
-</p>
-<p>
-<a href="https://github.com/geeky-ashu/DMA-Programing"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/dma-dark.svg">
-  <img src="assets/profile/dma-light.svg" width="340" alt="DMA Programming. DMA controller experiments in C.">
-</picture></a>
-<a href="https://github.com/geeky-ashu/Peeer-to-Peer-communication-using-RS-485-Link"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/rs485-dark.svg">
-  <img src="assets/profile/rs485-light.svg" width="340" alt="RS-485 Peer-to-Peer. Peer-to-peer communication over RS-485.">
-</picture></a>
+<picture>
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/projects-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/projects-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/projects-dark.svg">
+  <img src="assets/profile/projects-light.svg" width="100%" alt="Personal projects: Arm Cortex-M bootloader, cooperative and periodic task schedulers, DMA controller experiments in C, and RS-485 peer-to-peer communication.">
+</picture>
 </p>
 
+**Source code:** [Bootloader](https://github.com/geeky-ashu/Custom_Bootloader) · [DMA](https://github.com/geeky-ashu/DMA-Programing) · [RS-485](https://github.com/geeky-ashu/Peeer-to-Peer-communication-using-RS-485-Link)  
 **Scheduler implementations:** [Cooperative](https://github.com/geeky-ashu/Coperative-Scheduler) · [Periodic](https://github.com/geeky-ashu/Periodic-Scheduler)  
 **Also exploring:** [Image Processing](https://github.com/geeky-ashu/Image_Processing) · Computer vision experiments
 
