@@ -2,30 +2,30 @@
 <title>nanoRTOS · Example of preemptive scheduling on Arm Cortex-M4F</title>
 <rect x="0.5" y="0.5" width="359" height="444" rx="10" fill="#102327" stroke="#69d9af"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="33" font-size="13" fill="#69d9af">01 / OPERATING SYSTEMS</text>
-<text  font-weight="700" x="22" y="78" font-size="34" fill="#ecf4f7">nanoRTOS</text>
-<text  x="22" y="110" font-size="16" fill="#a1b3c2">I built a real-time kernel from</text>
-<text  x="22" y="133" font-size="16" fill="#a1b3c2">scratch in C for the Arm</text>
-<text  x="22" y="156" font-size="16" fill="#a1b3c2">Cortex-M4F.</text>
+<text  font-weight="700" x="22" y="78" font-size="34" fill="#f0f6fc">nanoRTOS</text>
+<text  x="22" y="110" font-size="16" fill="#b1c3d1">I built a real-time kernel from</text>
+<text  x="22" y="133" font-size="16" fill="#b1c3d1">scratch in C for the Arm</text>
+<text  x="22" y="156" font-size="16" fill="#b1c3d1">Cortex-M4F.</text>
 <g transform="translate(18 175) scale(0.9)">
-<text font-family="Consolas,monospace" font-weight="700" x="5" y="14" font-size="11" fill="#a1b3c2">EXAMPLE SCHEDULE</text>
+<text font-family="Consolas,monospace" font-weight="700" x="5" y="14" font-size="11" fill="#b1c3d1">EXAMPLE SCHEDULE</text>
 <text font-family="Consolas,monospace" text-anchor="middle" x="213" y="14" font-size="11" fill="#69d9af">PendSV switches</text>
-<path d="M153 22v82M273 22v82" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="3 4"/>
+<path d="M153 22v82M273 22v82" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="3 4"/>
 <path d="M60 44H353M60 84H353" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="48" font-size="12" fill="#a1b3c2">Task A</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="88" font-size="12" fill="#a1b3c2">Task B</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="48" font-size="12" fill="#b1c3d1">Task A</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="88" font-size="12" fill="#b1c3d1">Task B</text>
 <rect x="60" y="30" width="92" height="27" rx="5" fill="#0d1117" stroke="#69d9af"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="106.0" y="48" font-size="12" fill="#69d9af">Running</text>
-<rect x="154" y="70" width="118" height="27" rx="5" fill="#0d1117" stroke="#81c8f5"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="213.0" y="88" font-size="12" fill="#81c8f5">Running</text>
+<rect x="154" y="70" width="118" height="27" rx="5" fill="#0d1117" stroke="#79c0ff"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="213.0" y="88" font-size="12" fill="#79c0ff">Running</text>
 <rect x="274" y="30" width="79" height="27" rx="5" fill="#0d1117" stroke="#69d9af"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="313.5" y="48" font-size="12" fill="#69d9af">Resume</text>
 <path d="M153 20H273" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
-<path d="M60 112h293l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="127" font-size="12" fill="#a1b3c2">Time</text>
+<path d="M60 112h293l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="127" font-size="12" fill="#b1c3d1">Time</text>
 </g>
-<text  x="22" y="323" font-size="15" fill="#a1b3c2">Switch between cooperative and</text>
-<text  x="22" y="345" font-size="15" fill="#a1b3c2">preemptive scheduling at runtime.</text>
-<text  x="22" y="367" font-size="15" fill="#a1b3c2">Inspect task CPU usage and detect</text>
-<text  x="22" y="389" font-size="15" fill="#a1b3c2">circular semaphore waits from the</text>
-<text  x="22" y="411" font-size="15" fill="#a1b3c2">UART shell.</text>
+<text  x="22" y="323" font-size="15" fill="#b1c3d1">Switch between cooperative and</text>
+<text  x="22" y="345" font-size="15" fill="#b1c3d1">preemptive scheduling at runtime.</text>
+<text  x="22" y="367" font-size="15" fill="#b1c3d1">Inspect task CPU usage and detect</text>
+<text  x="22" y="389" font-size="15" fill="#b1c3d1">circular semaphore waits from the</text>
+<text  x="22" y="411" font-size="15" fill="#b1c3d1">UART shell.</text>
 </svg>

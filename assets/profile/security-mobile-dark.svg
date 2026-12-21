@@ -2,22 +2,22 @@
 <title>CVE-2026-10667 · Credited reporter: geeky-ashu</title>
 <rect x="0.5" y="0.5" width="359" height="319" rx="10" fill="#111b24" stroke="#2c404e"/>
 <text font-family="Consolas,monospace" font-weight="700" x="20" y="34" font-size="13" fill="#69d9af">ZEPHYR RTOS · HIGH SEVERITY</text>
-<text  font-weight="700" x="20" y="80" font-size="32" fill="#ecf4f7">CVE-2026-10667</text>
-<text  x="20" y="111" font-size="18" fill="#ecf4f7">Kernel use-after-free</text>
-<text  x="20" y="144" font-size="16" fill="#a1b3c2">Credited reporter: geeky-ashu</text>
+<text  font-weight="700" x="20" y="80" font-size="32" fill="#ffc349">CVE-2026-10667</text>
+<text  x="20" y="111" font-size="18" fill="#f0f6fc">Kernel use-after-free</text>
+<text  x="20" y="144" font-size="16" fill="#b1c3d1">Credited reporter: geeky-ashu</text>
 <g transform="translate(18 170) scale(0.9)">
-<text font-family="Consolas,monospace" font-weight="700" x="5" y="15" font-size="12" fill="#a1b3c2">SHARED OBJECT LIFETIME</text>
-<path d="M254 11h96l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" font-weight="700" x="5" y="15" font-size="12" fill="#b1c3d1">SHARED OBJECT LIFETIME</text>
+<path d="M254 11h96l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
 <path d="M50 47H354M50 93H354" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="23" y="51" font-size="12" fill="#a1b3c2">CPU 0</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="23" y="97" font-size="12" fill="#a1b3c2">CPU 1</text>
-<rect x="53" y="31" width="98" height="31" rx="5" fill="#0d1117" stroke="#81c8f5"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="102.0" y="51" font-size="12" fill="#81c8f5">Traverse</text>
-<rect x="159" y="77" width="76" height="31" rx="5" fill="#0d1117" stroke="#efbc73"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="197.0" y="97" font-size="12" fill="#efbc73">Free</text>
-<rect x="247" y="31" width="106" height="31" rx="5" fill="#0d1117" stroke="#efbc73"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="300.0" y="51" font-size="12" fill="#efbc73">Stale access</text>
-<path d="M235 25v90" fill="none" stroke="#efbc73" stroke-width="1.6" stroke-dasharray="3 4"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="133" font-size="12" fill="#a1b3c2">Illustrative timeline · not a trace</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="23" y="51" font-size="12" fill="#b1c3d1">CPU 0</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="23" y="97" font-size="12" fill="#b1c3d1">CPU 1</text>
+<rect x="53" y="31" width="98" height="31" rx="5" fill="#0d1117" stroke="#79c0ff"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="102.0" y="51" font-size="12" fill="#79c0ff">Traverse</text>
+<rect x="159" y="77" width="76" height="31" rx="5" fill="#0d1117" stroke="#ffc349"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="197.0" y="97" font-size="12" fill="#ffc349">Free</text>
+<rect x="247" y="31" width="106" height="31" rx="5" fill="#0d1117" stroke="#ffc349"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="300.0" y="51" font-size="12" fill="#ffc349">Stale access</text>
+<path d="M235 25v90" fill="none" stroke="#ffc349" stroke-width="1.6" stroke-dasharray="3 4"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="133" font-size="12" fill="#b1c3d1">Illustrative timeline · not a trace</text>
 </g>
 </svg>

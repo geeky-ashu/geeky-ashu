@@ -4,7 +4,7 @@
 <rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
 <path d="M22 27h18" fill="none" stroke="#086b51" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#466072">LINUX KERNEL</text>
-<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#152f40">8 merged commits</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#925c00">8 merged commits</text>
 <text  x="22" y="101" font-size="16" fill="#152f40">Memory safety. Kernel correctness.</text>
 <g transform="translate(22 116) scale(0.8777777777777778)">
 <rect x="3" y="31" width="25" height="24" rx="3" fill="#ffffff" stroke="#086b51"/>
@@ -23,7 +23,7 @@
 <text font-family="Consolas,monospace" text-anchor="middle" x="120" y="13" font-size="12" fill="#086b51">Accumulated data</text>
 <path d="M243 61v6h114v-6" fill="none" stroke="#075f9e" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="300" y="82" font-size="12" fill="#075f9e">Space left</text>
-<path d="M240 26v34" fill="none" stroke="#955400" stroke-width="1.6" stroke-dasharray="3 3"/>
+<path d="M240 26v34" fill="none" stroke="#925c00" stroke-width="1.6" stroke-dasharray="3 3"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="87" y="80" font-size="12" fill="#466072">Chunk size ≤ space left</text>
 </g>
 <path d="M22 218H338" fill="none" stroke="#c4d4de" stroke-width="1.6" stroke-dasharray="none"/>
@@ -34,7 +34,7 @@
 <rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
 <path d="M22 27h18" fill="none" stroke="#086b51" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#466072">ARM TRUSTED FIRMWARE</text>
-<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#152f40">3 merged fixes</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#925c00">3 merged fixes</text>
 <text  x="22" y="101" font-size="16" fill="#152f40">Checks at the firmware boundary.</text>
 <g transform="translate(22 116) scale(0.8777777777777778)">
 <rect x="2.0" y="24" width="102.0" height="36" rx="5" fill="#ffffff" stroke="#466072"/>
@@ -57,7 +57,7 @@
 <rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
 <path d="M22 27h18" fill="none" stroke="#086b51" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#466072">OP-TEE</text>
-<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#152f40">3 merged fixes</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#925c00">3 merged fixes</text>
 <text  x="22" y="101" font-size="16" fill="#152f40">Validation in trusted execution.</text>
 <g transform="translate(22 116) scale(0.8777777777777778)">
 <rect x="2.0" y="24" width="102.0" height="36" rx="5" fill="#ffffff" stroke="#466072"/>
@@ -69,8 +69,8 @@
 <text font-family="Consolas,monospace" text-anchor="middle" x="307.0" y="46" font-size="13" fill="#075f9e">Buffer</text>
 <path d="M235.0 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#466072" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="180" y="15" font-size="12" fill="#466072">Trusted application loader</text>
-<path d="M180 60v15h39" fill="none" stroke="#955400" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="290" y="79" font-size="11" fill="#955400">Reject if too large</text>
+<path d="M180 60v15h39" fill="none" stroke="#925c00" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="290" y="79" font-size="11" fill="#925c00">Reject if too large</text>
 </g>
 <path d="M22 218H338" fill="none" stroke="#c4d4de" stroke-width="1.6" stroke-dasharray="none"/>
 <text  x="22" y="242" font-size="15" fill="#466072">TA buffer checks · Pseudo-TA errors</text>
@@ -80,15 +80,15 @@
 <rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
 <path d="M22 27h18" fill="none" stroke="#086b51" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#466072">ZEPHYR RTOS</text>
-<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#152f40">1 merged fix</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#925c00">1 merged fix</text>
 <text  x="22" y="101" font-size="16" fill="#152f40">Getting time right.</text>
 <g transform="translate(22 116) scale(0.8777777777777778)">
 <path d="M6 58H354M12 54v10M36 54v10M60 54v10M84 54v10M108 54v10M132 54v10M156 54v10M180 54v10M204 54v10M228 54v10M252 54v10M276 54v10M300 54v10M324 54v10M348 54v10" fill="none" stroke="#c4d4de" stroke-width="1.6" stroke-dasharray="none"/>
 <path d="M84 25V66" fill="none" stroke="#075f9e" stroke-width="1.6" stroke-dasharray="4 3"/>
-<path d="M300 24V66" fill="none" stroke="#955400" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M300 24V66" fill="none" stroke="#925c00" stroke-width="1.6" stroke-dasharray="4 3"/>
 <path d="M6 51H300V31H354" fill="none" stroke="#086b51" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="84" y="16" font-size="12" fill="#075f9e">Now</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="300" y="16" font-size="12" fill="#955400">Deadline</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="300" y="16" font-size="12" fill="#925c00">Deadline</text>
 <path d="M84 66v5H300v-5" fill="none" stroke="#466072" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="192" y="87" font-size="12" fill="#086b51">Time remaining</text>
 </g>

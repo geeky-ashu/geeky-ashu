@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="110" viewBox="0 0 840 110" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>Ashutosh Desai, Firmware &amp; Systems Engineer</title>
-<rect y="14" width="3" height="62" fill="#dc9900"/>
-<text x="19" y="43" font-size="30" font-weight="700" letter-spacing="-0.7" fill="#f1f6fa">Ashutosh <tspan fill="#ffc349">Desai</tspan></text>
-<text x="19" y="72" font-size="17" fill="#b1c3d1">Firmware &amp; Systems Engineer <tspan fill="#a1b3c2">· 7+ years</tspan></text>
-<text x="19" y="99" font-size="14" font-style="italic" fill="#a1b3c2">C is the language, Arm is the architecture, and GDB is the therapist.</text>
+<rect y="14" width="3" height="62" fill="#ffc349"/>
+<text x="19" y="43" font-size="30" font-weight="700" letter-spacing="-0.7" fill="#f0f6fc">Ashutosh <tspan fill="#ffc349">Desai</tspan></text>
+<text x="19" y="72" font-size="17" fill="#b1c3d1">Firmware &amp; Systems Engineer <tspan fill="#b1c3d1">· 7+ years</tspan></text>
+<text x="19" y="99" font-size="14" font-style="italic" fill="#b1c3d1">C is the language, Arm is the architecture, and GDB is the therapist.</text>
 </svg>

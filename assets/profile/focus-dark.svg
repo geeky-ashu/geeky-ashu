@@ -5,25 +5,25 @@
 <path d="M2 9H104M2 18H104M2 27H104M13 3V33M33 3V33M53 3V33M73 3V33M93 3V33" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
 <path d="M2 27H25V9H104" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
 </g>
-<text  font-weight="700" x="160" y="40" font-size="17" fill="#ecf4f7">Board bring-up</text>
-<text  x="390" y="40" font-size="15" fill="#a1b3c2">Arm · Bare metal · Device drivers</text>
+<text  font-weight="700" x="160" y="40" font-size="17" fill="#f0f6fc">Board bring-up</text>
+<text  x="390" y="40" font-size="15" fill="#b1c3d1">Arm · Bare metal · Device drivers</text>
 <path d="M18 68H822" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
 <g transform="translate(22 84) scale(1)">
 <path d="M2 9H104M2 18H104M2 27H104M13 3V33M33 3V33M53 3V33M73 3V33M93 3V33" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
-<path d="M2 27H12V9H28V27H43V9H71V27H86V9H104" fill="none" stroke="#81c8f5" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M2 27H12V9H28V27H43V9H71V27H86V9H104" fill="none" stroke="#79c0ff" stroke-width="1.6" stroke-dasharray="none"/>
 </g>
-<text  font-weight="700" x="160" y="108" font-size="17" fill="#ecf4f7">Kernels &amp; runtime</text>
-<text  x="390" y="108" font-size="15" fill="#a1b3c2">Embedded Linux · RTOS · Scheduling</text>
+<text  font-weight="700" x="160" y="108" font-size="17" fill="#f0f6fc">Kernels &amp; runtime</text>
+<text  x="390" y="108" font-size="15" fill="#b1c3d1">Embedded Linux · RTOS · Scheduling</text>
 <path d="M18 136H822" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
 <g transform="translate(22 152) scale(1)">
 <path d="M2 9H104M2 18H104M2 27H104M13 3V33M33 3V33M53 3V33M73 3V33M93 3V33" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
-<path d="M2 18H41M65 18H104M53 2L66 7V16Q66 27 53 34Q40 27 40 16V7ZM46 17L51 22L60 12" fill="none" stroke="#efbc73" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M2 18H41M65 18H104M53 2L66 7V16Q66 27 53 34Q40 27 40 16V7ZM46 17L51 22L60 12" fill="none" stroke="#ffc349" stroke-width="1.6" stroke-dasharray="none"/>
 </g>
-<text  font-weight="700" x="160" y="176" font-size="17" fill="#ecf4f7">Platform security</text>
-<text  x="390" y="176" font-size="15" fill="#a1b3c2">Trusted Firmware-A · OP-TEE · TPM</text>
+<text  font-weight="700" x="160" y="176" font-size="17" fill="#f0f6fc">Platform security</text>
+<text  x="390" y="176" font-size="15" fill="#b1c3d1">Trusted Firmware-A · OP-TEE · TPM</text>
 <path d="M18 204H822" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="239" font-size="13" fill="#69d9af">LANGUAGES</text>
-<text  x="122" y="239" font-size="15" fill="#a1b3c2">C · C++ · Python · Assembly</text>
+<text  x="122" y="239" font-size="15" fill="#b1c3d1">C · C++ · Python · Assembly</text>
 <text font-family="Consolas,monospace" font-weight="700" x="442" y="239" font-size="13" fill="#69d9af">TOOLS</text>
-<text  x="542" y="239" font-size="15" fill="#a1b3c2">GDB · Git · QEMU · Yocto</text>
+<text  x="542" y="239" font-size="15" fill="#b1c3d1">GDB · Git · QEMU · Yocto</text>
 </svg>

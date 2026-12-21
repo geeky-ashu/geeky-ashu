@@ -3,42 +3,42 @@
 <g transform="translate(0 0) scale(1)">
 <rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#69d9af">02 / FIRMWARE</text>
-<text  font-weight="700" x="22" y="74" font-size="24" fill="#ecf4f7">STM32 Bootloader</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#f0f6fc">STM32 Bootloader</text>
 <g transform="translate(22 93) scale(0.8777777777777778)">
 <rect x="3" y="29" width="110" height="37" rx="4" fill="#0d1117" stroke="#69d9af"/>
-<rect x="117" y="29" width="240" height="37" rx="4" fill="#0d1117" stroke="#81c8f5"/>
+<rect x="117" y="29" width="240" height="37" rx="4" fill="#0d1117" stroke="#79c0ff"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="58" y="52" font-size="12" fill="#69d9af">Bootloader</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="237" y="52" font-size="12" fill="#81c8f5">Application</text>
-<path d="M58 29V13H211v11l-4 -5m4 5l4 -5" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="260" y="17" font-size="12" fill="#a1b3c2">Handoff</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="74" y="84" font-size="12" fill="#a1b3c2">Flash · not to scale</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="237" y="52" font-size="12" fill="#79c0ff">Application</text>
+<path d="M58 29V13H211v11l-4 -5m4 5l4 -5" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="260" y="17" font-size="12" fill="#b1c3d1">Handoff</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="74" y="84" font-size="12" fill="#b1c3d1">Flash · not to scale</text>
 </g>
-<text  x="22" y="207" font-size="15" fill="#a1b3c2">Receive commands over UART, check</text>
-<text  x="22" y="229" font-size="15" fill="#a1b3c2">their CRC, program flash and launch</text>
-<text  x="22" y="251" font-size="15" fill="#a1b3c2">the application.</text>
+<text  x="22" y="207" font-size="15" fill="#b1c3d1">Receive commands over UART, check</text>
+<text  x="22" y="229" font-size="15" fill="#b1c3d1">their CRC, program flash and launch</text>
+<text  x="22" y="251" font-size="15" fill="#b1c3d1">the application.</text>
 </g>
 <g transform="translate(0 300) scale(1)">
 <rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#69d9af">03 / ARCHITECTURE</text>
-<text  font-weight="700" x="22" y="74" font-size="24" fill="#ecf4f7">L1/L2 Cache Simulator</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#f0f6fc">L1/L2 Cache Simulator</text>
 <g transform="translate(22 93) scale(0.8777777777777778)">
-<rect x="2.0" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#a1b3c2"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="37.125" y="46" font-size="13" fill="#a1b3c2">CPU</text>
+<rect x="2.0" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#b1c3d1"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="37.125" y="46" font-size="13" fill="#b1c3d1">CPU</text>
 <rect x="97.25" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#69d9af"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="132.375" y="46" font-size="13" fill="#69d9af">L1</text>
-<path d="M76.25 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
-<rect x="192.5" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#81c8f5"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="227.625" y="46" font-size="13" fill="#81c8f5">L2</text>
-<path d="M171.5 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
-<rect x="287.75" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#a1b3c2"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="322.875" y="46" font-size="13" fill="#a1b3c2">RAM</text>
-<path d="M266.75 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="14" font-size="12" fill="#a1b3c2">Read miss path</text>
-<path d="M325 65v9H230M130 74H35v-8l-4 5m4 -5l4 5" fill="none" stroke="#81c8f5" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="78" font-size="12" fill="#81c8f5">Data return</text>
+<path d="M76.25 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="192.5" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#79c0ff"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="227.625" y="46" font-size="13" fill="#79c0ff">L2</text>
+<path d="M171.5 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="287.75" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#b1c3d1"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="322.875" y="46" font-size="13" fill="#b1c3d1">RAM</text>
+<path d="M266.75 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="14" font-size="12" fill="#b1c3d1">Read miss path</text>
+<path d="M325 65v9H230M130 74H35v-8l-4 5m4 -5l4 5" fill="none" stroke="#79c0ff" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="78" font-size="12" fill="#79c0ff">Data return</text>
 </g>
-<text  x="22" y="207" font-size="15" fill="#a1b3c2">Replay memory traces in C++ to see</text>
-<text  x="22" y="229" font-size="15" fill="#a1b3c2">how block size and associativity</text>
-<text  x="22" y="251" font-size="15" fill="#a1b3c2">affect cache hits and misses.</text>
+<text  x="22" y="207" font-size="15" fill="#b1c3d1">Replay memory traces in C++ to see</text>
+<text  x="22" y="229" font-size="15" fill="#b1c3d1">how block size and associativity</text>
+<text  x="22" y="251" font-size="15" fill="#b1c3d1">affect cache hits and misses.</text>
 </g>
 </svg>

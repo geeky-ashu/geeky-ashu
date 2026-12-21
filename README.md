@@ -1,7 +1,9 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/bring-up-still.png">
-  <img src="assets/profile/bring-up.gif" width="100%" alt="Serial boot and PCB heartbeat. I bring hardware to life. From first silicon to systems at scale.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/bring-up-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/bring-up-light-still.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/bring-up.gif">
+  <img src="assets/profile/bring-up-light.gif" width="100%" alt="Serial boot lights up the memory traces, security shield and four processor cores. I bring hardware to life. From first silicon to systems at scale.">
 </picture>
 <picture>
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-mobile-dark.svg">

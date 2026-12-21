@@ -2,7 +2,7 @@
 <title>CVE-2026-10667 · Credited reporter: geeky-ashu</title>
 <rect x="0.5" y="0.5" width="839" height="193" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
 <text font-family="Consolas,monospace" font-weight="700" x="20" y="34" font-size="13" fill="#086b51">ZEPHYR RTOS · HIGH SEVERITY</text>
-<text  font-weight="700" x="20" y="80" font-size="32" fill="#152f40">CVE-2026-10667</text>
+<text  font-weight="700" x="20" y="80" font-size="32" fill="#925c00">CVE-2026-10667</text>
 <text  x="20" y="111" font-size="18" fill="#152f40">Kernel use-after-free</text>
 <text  x="20" y="144" font-size="16" fill="#466072">Credited reporter: geeky-ashu</text>
 <g transform="translate(430 25) scale(1)">
@@ -13,11 +13,11 @@
 <text font-family="Consolas,monospace" text-anchor="middle" x="23" y="97" font-size="12" fill="#466072">CPU 1</text>
 <rect x="53" y="31" width="98" height="31" rx="5" fill="#ffffff" stroke="#075f9e"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="102.0" y="51" font-size="12" fill="#075f9e">Traverse</text>
-<rect x="159" y="77" width="76" height="31" rx="5" fill="#ffffff" stroke="#955400"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="197.0" y="97" font-size="12" fill="#955400">Free</text>
-<rect x="247" y="31" width="106" height="31" rx="5" fill="#ffffff" stroke="#955400"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="300.0" y="51" font-size="12" fill="#955400">Stale access</text>
-<path d="M235 25v90" fill="none" stroke="#955400" stroke-width="1.6" stroke-dasharray="3 4"/>
+<rect x="159" y="77" width="76" height="31" rx="5" fill="#ffffff" stroke="#925c00"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="197.0" y="97" font-size="12" fill="#925c00">Free</text>
+<rect x="247" y="31" width="106" height="31" rx="5" fill="#ffffff" stroke="#925c00"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="300.0" y="51" font-size="12" fill="#925c00">Stale access</text>
+<path d="M235 25v90" fill="none" stroke="#925c00" stroke-width="1.6" stroke-dasharray="3 4"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="180" y="133" font-size="12" fill="#466072">Illustrative timeline · not a trace</text>
 </g>
 </svg>
