@@ -1,53 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="584" viewBox="0 0 410 584" font-family="Arial,Helvetica,sans-serif" role="img">
-<title>Ashutosh Desai · Firmware and systems engineering</title>
-<rect x="0.5" y="0.5" width="409" height="239" rx="10" fill="#111b24" stroke="#2c404e"/>
-<circle cx="18" cy="18" r="3" fill="#e68a84"/>
-<circle cx="31" cy="18" r="3" fill="#edc77e"/>
-<circle cx="44" cy="18" r="3" fill="#69d9af"/>
-<text font-family="Consolas,monospace" font-weight="700" x="64" y="23" font-size="12" fill="#a1b3c2">BRING-UP CONSOLE</text>
-<path d="M1 35H409M18 211H392" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" x="18" y="65" font-size="16" fill="#69d9af">$ ./board --bring-up</text>
-<style>@media(prefers-reduced-motion:no-preference){@keyframes step0{0%,2%{opacity:.18}6%,88%{opacity:1}94%,100%{opacity:.18}}.step0{animation:step0 8s linear infinite}@keyframes step1{0%,12%{opacity:.18}16%,88%{opacity:1}94%,100%{opacity:.18}}.step1{animation:step1 8s linear infinite}@keyframes step2{0%,22%{opacity:.18}26%,88%{opacity:1}94%,100%{opacity:.18}}.step2{animation:step2 8s linear infinite}@keyframes step3{0%,32%{opacity:.18}36%,88%{opacity:1}94%,100%{opacity:.18}}.step3{animation:step3 8s linear infinite}@keyframes step4{0%,42%{opacity:.18}46%,88%{opacity:1}94%,100%{opacity:.18}}.step4{animation:step4 8s linear infinite}@keyframes step5{0%,52%{opacity:.18}56%,88%{opacity:1}94%,100%{opacity:.18}}.step5{animation:step5 8s linear infinite}}</style>
-<g class="step0">
-<text font-family="Consolas,monospace" x="18" y="94" font-size="14" fill="#69d9af">[ OK ]</text>
-<text font-family="Consolas,monospace" x="82" y="94" font-size="14" fill="#ecf4f7">power rails stable</text>
-</g>
-<g class="step1">
-<text font-family="Consolas,monospace" x="18" y="114" font-size="14" fill="#69d9af">[ OK ]</text>
-<text font-family="Consolas,monospace" x="82" y="114" font-size="14" fill="#ecf4f7">clocks locked</text>
-</g>
-<g class="step2">
-<text font-family="Consolas,monospace" x="18" y="134" font-size="14" fill="#69d9af">[ OK ]</text>
-<text font-family="Consolas,monospace" x="82" y="134" font-size="14" fill="#ecf4f7">memory initialized</text>
-</g>
-<g class="step3">
-<text font-family="Consolas,monospace" x="18" y="154" font-size="14" fill="#69d9af">[ OK ]</text>
-<text font-family="Consolas,monospace" x="82" y="154" font-size="14" fill="#ecf4f7">serial console ready</text>
-</g>
-<g class="step4">
-<text font-family="Consolas,monospace" x="18" y="174" font-size="14" fill="#69d9af">[ OK ]</text>
-<text font-family="Consolas,monospace" x="82" y="174" font-size="14" fill="#ecf4f7">boot image verified</text>
-</g>
-<g class="step5">
-<text font-family="Consolas,monospace" x="18" y="194" font-size="14" fill="#69d9af">[ OK ]</text>
-<text font-family="Consolas,monospace" x="82" y="194" font-size="14" fill="#ecf4f7">firmware running</text>
-</g>
-<text font-family="Consolas,monospace" font-weight="700" x="18" y="230" font-size="11" fill="#69d9af">BRING-UP SEQUENCE</text>
-<text font-family="Consolas,monospace" x="268" y="230" font-size="12" fill="#a1b3c2">console ready</text>
-<g transform="translate(0 260) scale(1)">
-<rect x="0.5" y="0.5" width="409" height="239" rx="10" fill="#0d1117" stroke="#2c404e"/>
-<path d="M24 18H48" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" font-weight="700" x="60" y="23" font-size="12" fill="#69d9af">FIRMWARE / SYSTEMS</text>
-<text  font-weight="700" x="24" y="78" font-size="34" fill="#ecf4f7">Ashutosh Desai</text>
-<text  font-weight="700" x="24" y="116" font-size="19" fill="#ecf4f7">Firmware &amp; Systems Engineer</text>
-<text  x="24" y="146" font-size="16" fill="#a1b3c2">7+ years shipping production firmware.</text>
-<path d="M24 169H386" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
-<text  x="24" y="195" font-size="16" fill="#a1b3c2">Arm · Embedded Linux · RTOS</text>
-<text  x="24" y="221" font-size="16" fill="#a1b3c2">Trusted firmware · Platform security</text>
-</g>
-<g transform="translate(0 520) scale(1)">
-<rect x="0" y="0" width="4" height="62" rx="2" fill="#dc9900" stroke="none"/>
-<text x="18" y="26" font-size="26" font-weight="700" fill="#ecf4f7">I bring hardware to <tspan fill="#ffc349">life.</tspan></text>
-<text  x="18" y="54" font-size="18" fill="#a1b3c2">From first silicon to systems at scale.</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="118" viewBox="0 0 360 118" font-family="Arial,Helvetica,sans-serif" role="img">
+<title>Ashutosh Desai, Firmware &amp; Systems Engineer</title>
+<rect y="14" width="3" height="54" fill="#dc9900"/>
+<text x="19" y="36" font-size="25" font-weight="700" letter-spacing="-0.7" fill="#f1f6fa">Ashutosh <tspan fill="#ffc349">Desai</tspan></text>
+<text x="19" y="64" font-size="14" fill="#b1c3d1">Firmware &amp; Systems Engineer <tspan fill="#a1b3c2">· 7+ years</tspan></text>
+<text x="19" y="91" font-size="14" font-style="italic" fill="#a1b3c2">C is the language, Arm is the architecture,</text>
+<text x="19" y="110" font-size="14" font-style="italic" fill="#a1b3c2">and GDB is the therapist.</text>
 </svg>

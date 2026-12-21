@@ -1,13 +1,15 @@
 <p>
 <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/bring-up-still.png">
+  <img src="assets/profile/bring-up.gif" width="100%" alt="Serial boot and PCB heartbeat. I bring hardware to life. From first silicon to systems at scale.">
+</picture>
+<picture>
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-mobile-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/profile/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
-  <img src="assets/profile/hero-light.svg" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer. 7+ years shipping production firmware. Arm, Embedded Linux, RTOS, trusted firmware and platform security. I bring hardware to life. From first silicon to systems at scale.">
+  <img src="assets/profile/hero-light.svg" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer · 7+ years. C is the language, Arm is the architecture, and GDB is the therapist.">
 </picture>
 </p>
-
-**C is the language, Arm is the architecture, and GDB is the therapist.**
 
 <p>
 <picture>
