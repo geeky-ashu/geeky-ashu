@@ -1,21 +1,21 @@
-<img align="left" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2000&pause=500&color=39D353&background=0D1117FF&multiline=true&repeat=true&width=380&height=240&lines=%24+.%2Fashutosh+--init;%5B%23%23%23%23......%5D+40%25++booting...;%5B%23%23%23%23%23%23%23%23..%5D+80%25++booting...;%5B%23%23%23%23%23%23%23%23%23%23%5D+100%25+ready;%3E+bootloader+%3A+u-boot+custom++%5BOK%5D;%3E+kernel+++++%3A+linux+5.x++++++%5BOK%5D;%3E+drv-core+++%3A+subsys+init++++%5BOK%5D;%3E+drivers++++%3A+spi+i2c+uart+++%5BOK%5D;%3E+yocto%2Fbsp++%3A+rootfs+ready+++%5BOK%5D;%24+%E2%96%88" width="380" alt="ashutosh-init"/>
-
-# Ashutosh Desai
-
-**Firmware & Systems Engineer**
-
-7+ years shipping production firmware.
-
-Arm · Linux · RTOS · Platform security
-
-**Close to hardware. Contributing upstream.**
-
-<br clear="all">
+<p>
+<picture>
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
+  <img src="assets/profile/hero-light.svg" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer. 7+ years shipping production firmware. Arm, Embedded Linux, RTOS, trusted firmware and platform security.">
+</picture>
+</p>
 
 I build bootloaders, bring up boards, and debug the places where hardware meets software. **C is the language, Arm is the architecture, and GDB is the therapist.**
 
-<p align="center">
-<strong>15 merged fixes &nbsp; · &nbsp; 4 upstream projects &nbsp; · &nbsp; 1 CVE reporter credit</strong>
+<p>
+<picture>
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/record-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/record-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/record-dark.svg">
+  <img src="assets/profile/record-light.svg" width="100%" alt="15 merged fixes · 4 upstream projects · 1 CVE reporter credit">
+</picture>
 </p>
 
 ## Upstream Engineering
@@ -34,7 +34,7 @@ Selected work improving correctness and robustness in established systems projec
 **Selected fixes:** [Linux](https://github.com/torvalds/linux/commit/55bd5e685bda455b9b50c835f8c8442d52a344a3) · [TF-A](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49795) · [OP-TEE](https://github.com/OP-TEE/optee_os/pull/7774) · [Zephyr](https://github.com/zephyrproject-rtos/zephyr/pull/108357)
 
 <details>
-<summary><strong>Explore all 15 merged fixes and additional contributions</strong></summary>
+<summary><strong>Explore 15 merged fixes and additional contributions</strong></summary>
 
 ### Linux kernel
 
@@ -98,37 +98,36 @@ Both reports are open as of December 20, 2026.
 
 ## Selected Projects
 
-Hands-on explorations of boot, scheduling and hardware interfaces.
+<p>
+<a href="https://github.com/geeky-ashu/nanoRTOS"><picture>
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/nanortos-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/nanortos-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/nanortos-dark.svg">
+  <img src="assets/profile/nanortos-light.svg" width="100%" alt="nanoRTOS: a real-time kernel built from scratch in C for Arm Cortex-M4F. Cooperative and preemptive scheduling, PendSV context switching, task CPU usage and deadlock detection via UART.">
+</picture></a>
+</p>
 
 <p>
 <picture>
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/projects-mobile-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/profile/projects-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/projects-dark.svg">
-  <img src="assets/profile/projects-light.svg" width="100%" alt="Personal projects: Arm Cortex-M bootloader, cooperative and periodic task schedulers, DMA controller experiments in C, and RS-485 peer-to-peer communication.">
+  <img src="assets/profile/projects-light.svg" width="100%" alt="STM32 bootloader: UART commands, CRC checks, flash programming and application handoff. L1/L2 cache simulator: replay memory traces in C++ to study cache hits and misses.">
 </picture>
 </p>
 
-**Source code:** [Bootloader](https://github.com/geeky-ashu/Custom_Bootloader) · [DMA](https://github.com/geeky-ashu/DMA-Programing) · [RS-485](https://github.com/geeky-ashu/Peeer-to-Peer-communication-using-RS-485-Link)  
-**Scheduler implementations:** [Cooperative](https://github.com/geeky-ashu/Coperative-Scheduler) · [Periodic](https://github.com/geeky-ashu/Periodic-Scheduler)  
-**Also exploring:** [Image Processing](https://github.com/geeky-ashu/Image_Processing) · Computer vision experiments
+**Source code:** [nanoRTOS](https://github.com/geeky-ashu/nanoRTOS) · [STM32 Bootloader](https://github.com/geeky-ashu/Custom_Bootloader) · [L1/L2 Cache Simulator](https://github.com/geeky-ashu/MultiLevel_Cache_Simulator)
 
 ## Technical Focus
 
-**Languages:** C · C++ · Python · Assembly  
-**Systems:** Arm · Embedded Linux · RTOS · Device Drivers · Board Bring-Up  
-**Trusted computing:** TF-A · OP-TEE · TPM · Platform Security  
-**Tools:** GDB · Git · QEMU · Yocto
+<p>
+<picture>
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/focus-mobile-dark.svg">
+  <source media="(max-width: 1100px)" srcset="assets/profile/focus-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/focus-dark.svg">
+  <img src="assets/profile/focus-light.svg" width="100%" alt="Board bring-up, Arm, bare metal, device drivers, Embedded Linux, RTOS, scheduling, Trusted Firmware-A, OP-TEE and TPM. Languages: C, C++, Python, Assembly. Tools: GDB, Git, QEMU, Yocto.">
+</picture>
+</p>
 
----
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/desaiashutosh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:ashutoshdesai993@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
-<a href="https://github.com/geeky-ashu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:1a4d2e,100:0d1117&height=120&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+`geeky-ashu ~ $ ./connect` &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/desaiashutosh) · [Email ↗](mailto:ashutoshdesai993@gmail.com) · [GitHub ↗](https://github.com/geeky-ashu)
 

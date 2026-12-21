@@ -1,0 +1,7 @@
+# Edit these counts and push to main. GitHub Actions refreshes the README and cards.
+# Count original merged fixes only, not backports, reports or sign-offs.
+# Add new evidence links separately in README.md.
+linux: 8
+tfa: 3
+optee: 3
+zephyr: 1

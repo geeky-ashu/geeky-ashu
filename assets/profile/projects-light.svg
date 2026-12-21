@@ -1,36 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="372" viewBox="0 0 840 372" role="img">
-  <title>Personal projects: Custom Bootloader, Task Schedulers, DMA Programming and RS-485 Peer-to-Peer.</title>
-  <style>
-    .card{fill:#f1f6f8;stroke:#c5d7df}.icon{fill:none;stroke:#087e5b;stroke-width:2}
-    text{font-family:Arial,Helvetica,sans-serif;fill:#172d3e}.label{font:600 16px Consolas,monospace;fill:#087e5b}.name{font-size:28px;font-weight:700}.body{font-size:18px;fill:#4b6575}
-  </style>
-  <g>
-    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
-    <text class="label" x="22" y="34">01 / BOOT</text>
-    <rect class="icon" x="330" y="22" width="48" height="48" rx="6"/><rect class="icon" x="342" y="34" width="24" height="24" rx="3"/>
-    <path class="icon" d="M324 34h6m-6 12h6m-6 12h6m48-24h6m-6 12h6m-6 12h6M342 16v6m12-6v6m12-6v6m-24 48v6m12-6v6m12-6v6"/>
-    <text class="name" x="22" y="114">Custom Bootloader</text>
-    <text class="body" x="22" y="148">Arm Cortex-M · Bare-metal firmware</text>
-  </g>
-  <g transform="translate(430 0)">
-    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
-    <text class="label" x="22" y="34">02 / SCHEDULING</text>
-    <rect class="icon" x="316" y="26" width="28" height="12" rx="2"/><rect class="icon" x="336" y="46" width="28" height="12" rx="2"/><rect class="icon" x="356" y="66" width="28" height="12" rx="2"/>
-    <text class="name" x="22" y="114">Task Schedulers</text>
-    <text class="body" x="22" y="148">Cooperative · Timer-based periodic</text>
-  </g>
-  <g transform="translate(0 196)">
-    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
-    <text class="label" x="22" y="34">03 / DATA MOVEMENT</text>
-    <rect class="icon" x="312" y="26" width="20" height="46" rx="3"/><rect class="icon" x="366" y="26" width="20" height="46" rx="3"/><path class="icon" d="M338 49h22m-8-8 8 8-8 8"/>
-    <text class="name" x="22" y="114">DMA Programming</text>
-    <text class="body" x="22" y="148">DMA controller experiments in C</text>
-  </g>
-  <g transform="translate(430 196)">
-    <rect class="card" x=".5" y=".5" width="409" height="175" rx="12"/>
-    <text class="label" x="22" y="34">04 / COMMUNICATION</text>
-    <rect class="icon" x="318" y="24" width="14" height="48" rx="3"/><rect class="icon" x="370" y="24" width="14" height="48" rx="3"/><path class="icon" d="M332 38h38m-38 20h38"/>
-    <text class="name" x="22" y="114">RS-485 Peer-to-Peer</text>
-    <text class="body" x="22" y="148">Communication between embedded nodes</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="282" viewBox="0 0 840 282" font-family="Arial,Helvetica,sans-serif" role="img">
+<title>STM32 Bootloader and L1/L2 Cache Simulator</title>
+<g transform="translate(0 0) scale(1)">
+<rect x="0.5" y="0.5" width="409" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
+<text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#086b51">02 / FIRMWARE</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#152f40">STM32 Bootloader</text>
+<g transform="translate(22 93) scale(1.0166666666666666)">
+<rect x="3" y="29" width="110" height="37" rx="4" fill="#ffffff" stroke="#086b51"/>
+<rect x="117" y="29" width="240" height="37" rx="4" fill="#ffffff" stroke="#075f9e"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="58" y="52" font-size="12" fill="#086b51">Bootloader</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="237" y="52" font-size="12" fill="#075f9e">Application</text>
+<path d="M58 29V13H211v11l-4 -5m4 5l4 -5" fill="none" stroke="#466072" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="260" y="17" font-size="12" fill="#466072">Handoff</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="74" y="84" font-size="12" fill="#466072">Flash · not to scale</text>
+</g>
+<text  x="22" y="207" font-size="15" fill="#466072">Receive commands over UART, check their CRC,</text>
+<text  x="22" y="229" font-size="15" fill="#466072">program flash and launch the application.</text>
+</g>
+<g transform="translate(430 0) scale(1)">
+<rect x="0.5" y="0.5" width="409" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
+<text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#086b51">03 / ARCHITECTURE</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#152f40">L1/L2 Cache Simulator</text>
+<g transform="translate(22 93) scale(1.0166666666666666)">
+<rect x="2.0" y="24" width="70.25" height="36" rx="5" fill="#ffffff" stroke="#466072"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="37.125" y="46" font-size="13" fill="#466072">CPU</text>
+<rect x="97.25" y="24" width="70.25" height="36" rx="5" fill="#ffffff" stroke="#086b51"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="132.375" y="46" font-size="13" fill="#086b51">L1</text>
+<path d="M76.25 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#466072" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="192.5" y="24" width="70.25" height="36" rx="5" fill="#ffffff" stroke="#075f9e"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="227.625" y="46" font-size="13" fill="#075f9e">L2</text>
+<path d="M171.5 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#466072" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="287.75" y="24" width="70.25" height="36" rx="5" fill="#ffffff" stroke="#466072"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="322.875" y="46" font-size="13" fill="#466072">RAM</text>
+<path d="M266.75 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#466072" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="14" font-size="12" fill="#466072">Read miss path</text>
+<path d="M325 65v9H230M130 74H35v-8l-4 5m4 -5l4 5" fill="none" stroke="#075f9e" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="78" font-size="12" fill="#075f9e">Data return</text>
+</g>
+<text  x="22" y="207" font-size="15" fill="#466072">Replay memory traces in C++ to see how block</text>
+<text  x="22" y="229" font-size="15" fill="#466072">size and associativity affect cache hits and</text>
+<text  x="22" y="251" font-size="15" fill="#466072">misses.</text>
+</g>
 </svg>

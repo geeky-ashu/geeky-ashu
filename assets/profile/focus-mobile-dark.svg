@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="368" viewBox="0 0 360 368" font-family="Arial,Helvetica,sans-serif" role="img">
+<title>Board bring-up, kernels, platform security, languages and tools</title>
+<rect x="0.5" y="0.5" width="359" height="367" rx="10" fill="#111b24" stroke="#2c404e"/>
+<g transform="translate(258 10) scale(0.72)">
+<path d="M2 9H104M2 18H104M2 27H104M13 3V33M33 3V33M53 3V33M73 3V33M93 3V33" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M2 27H25V9H104" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+</g>
+<text  font-weight="700" x="18" y="30" font-size="17" fill="#ecf4f7">Board bring-up</text>
+<text  x="18" y="59" font-size="15" fill="#a1b3c2">Arm · Bare metal · Device drivers</text>
+<path d="M18 80H342" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<g transform="translate(258 90) scale(0.72)">
+<path d="M2 9H104M2 18H104M2 27H104M13 3V33M33 3V33M53 3V33M73 3V33M93 3V33" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M2 27H12V9H28V27H43V9H71V27H86V9H104" fill="none" stroke="#81c8f5" stroke-width="1.6" stroke-dasharray="none"/>
+</g>
+<text  font-weight="700" x="18" y="110" font-size="17" fill="#ecf4f7">Kernels &amp; runtime</text>
+<text  x="18" y="139" font-size="15" fill="#a1b3c2">Embedded Linux · RTOS · Scheduling</text>
+<path d="M18 160H342" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<g transform="translate(258 170) scale(0.72)">
+<path d="M2 9H104M2 18H104M2 27H104M13 3V33M33 3V33M53 3V33M73 3V33M93 3V33" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M2 18H41M65 18H104M53 2L66 7V16Q66 27 53 34Q40 27 40 16V7ZM46 17L51 22L60 12" fill="none" stroke="#efbc73" stroke-width="1.6" stroke-dasharray="none"/>
+</g>
+<text  font-weight="700" x="18" y="190" font-size="17" fill="#ecf4f7">Platform security</text>
+<text  x="18" y="219" font-size="15" fill="#a1b3c2">Trusted Firmware-A · OP-TEE · TPM</text>
+<path d="M18 240H342" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" font-weight="700" x="18" y="266" font-size="13" fill="#69d9af">LANGUAGES</text>
+<text  x="18" y="290" font-size="15" fill="#a1b3c2">C · C++ · Python · Assembly</text>
+<text font-family="Consolas,monospace" font-weight="700" x="18" y="324" font-size="13" fill="#69d9af">TOOLS</text>
+<text  x="18" y="348" font-size="15" fill="#a1b3c2">GDB · Git · QEMU · Yocto</text>
+</svg>

@@ -1,53 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="492" viewBox="0 0 840 492" role="img">
-  <title>Upstream engineering: Linux 8, TF-A 3, OP-TEE 3, Zephyr 1 merged fixes.</title>
-  <style>
-    .card{fill:#111b24;stroke:#2c404e}.inset{fill:#0d1117;stroke:#2c404e}.accent{fill:#69d9af}.trace{fill:none;stroke:#69d9af;stroke-width:2}.rule{stroke:#2c404e}
-    text{font-family:Arial,Helvetica,sans-serif;fill:#ecf4f7}.label{font:600 16px Consolas,monospace;fill:#a1b3c2}.count{font-size:30px;font-weight:700}.body{font-size:18px}.muted{font-size:18px;fill:#a1b3c2}.mono{font:16px Consolas,monospace;fill:#69d9af}
-  </style>
-  <g>
-    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
-    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">LINUX KERNEL</text>
-    <text class="count" x="22" y="76">8 merged commits</text>
-    <text class="body" x="22" y="106">Memory safety. Kernel correctness.</text>
-    <rect class="inset" x="22" y="126" width="82" height="36" rx="5"/><text class="mono" x="42" y="150">KVM</text>
-    <rect class="inset" x="116" y="126" width="82" height="36" rx="5"/><text class="mono" x="136" y="150">DRM</text>
-    <rect class="inset" x="210" y="126" width="82" height="36" rx="5"/><text class="mono" x="230" y="150">NFC</text>
-    <rect class="inset" x="304" y="126" width="82" height="36" rx="5"/><text class="mono" x="320" y="150">RUST</text>
-    <text class="muted" x="22" y="196">KVM / AMD SEV · DRM / DisplayPort</text>
-    <text class="muted" x="22" y="221">V3D · NFC · Rust synchronization</text>
-  </g>
-  <g transform="translate(430 0)">
-    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
-    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">ARM TRUSTED FIRMWARE</text>
-    <text class="count" x="22" y="76">3 merged fixes</text>
-    <text class="body" x="22" y="106">Checks at the firmware boundary.</text>
-    <rect class="inset" x="28" y="128" width="38" height="32" rx="4"/>
-    <path class="trace" d="M22 136h6m-6 16h6m38-16h6m-6 16h6M38 122v6m16-6v6m-16 32v6m16-6v6M72 144h24m134 0h30"/>
-    <rect class="inset" x="96" y="126" width="134" height="36" rx="5"/>
-    <text class="mono" x="114" y="150">EL3 / TF-A</text><text class="mono" x="270" y="150">VALIDATE</text>
-    <text class="muted" x="22" y="196">IPI bounds · Caller security flags</text>
-    <text class="muted" x="22" y="221">RMM / LFA failure handling</text>
-  </g>
-  <g transform="translate(0 256)">
-    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
-    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">OP-TEE</text>
-    <text class="count" x="22" y="76">3 merged fixes</text>
-    <text class="body" x="22" y="106">Validation in trusted execution.</text>
-    <rect class="inset" x="22" y="126" width="106" height="36" rx="5"/><text class="mono" x="50" y="150">INPUT</text>
-    <rect class="inset" x="151" y="126" width="106" height="36" rx="5"/><text class="mono" x="179" y="150">CHECK</text>
-    <rect class="inset" x="280" y="126" width="106" height="36" rx="5"/><text class="mono" x="299" y="150">SERVICE</text>
-    <path class="trace" d="M128 144h23m106 0h23"/>
-    <text class="muted" x="22" y="196">TA buffer checks · Pseudo-TA errors</text>
-    <text class="muted" x="22" y="221">Device-tree provider-cell bounds</text>
-  </g>
-  <g transform="translate(430 256)">
-    <rect class="card" x=".5" y=".5" width="409" height="235" rx="12"/>
-    <path class="trace" d="M22 28h18"/><text class="label" x="50" y="34">ZEPHYR RTOS</text>
-    <text class="count" x="22" y="76">1 merged fix</text>
-    <text class="body" x="22" y="106">Getting time right.</text>
-    <path class="rule" d="M22 160h364m-334-7v14m40-14v14m40-14v14m40-14v14m40-14v14m40-14v14m40-14v14m40-14v14"/>
-    <path class="trace" d="M22 152h70v-26h78v26h116v-26h100"/>
-    <text class="muted" x="22" y="196">POSIX absolute-timer reference time</text>
-    <text class="muted" x="22" y="221">Plus separately credited CVE research</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="582" viewBox="0 0 840 582" font-family="Arial,Helvetica,sans-serif" role="img">
+<title>Upstream engineering: Linux kernel, 8 merged commits; Arm Trusted Firmware, 3 merged fixes; OP-TEE, 3 merged fixes; Zephyr RTOS, 1 merged fix.</title>
+<g transform="translate(0 0) scale(1)">
+<rect x="0.5" y="0.5" width="409" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
+<path d="M22 27h18" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#a1b3c2">LINUX KERNEL</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#ecf4f7">8 merged commits</text>
+<text  x="22" y="101" font-size="16" fill="#ecf4f7">Memory safety. Kernel correctness.</text>
+<g transform="translate(22 116) scale(1.0166666666666666)">
+<rect x="3" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="33" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="63" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="93" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="123" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="153" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="183" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="213" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#69d9af"/>
+<rect x="243" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#81c8f5"/>
+<rect x="273" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#81c8f5"/>
+<rect x="303" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#81c8f5"/>
+<rect x="333" y="31" width="25" height="24" rx="3" fill="#0d1117" stroke="#81c8f5"/>
+<path d="M3 24v-5h235v5" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="120" y="13" font-size="12" fill="#69d9af">Accumulated data</text>
+<path d="M243 61v6h114v-6" fill="none" stroke="#81c8f5" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="300" y="82" font-size="12" fill="#81c8f5">Space left</text>
+<path d="M240 26v34" fill="none" stroke="#efbc73" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="87" y="80" font-size="12" fill="#a1b3c2">Chunk size ≤ space left</text>
+</g>
+<path d="M22 218H388" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<text  x="22" y="242" font-size="14" fill="#a1b3c2">KVM / AMD SEV · DRM / DisplayPort</text>
+<text  x="22" y="263" font-size="14" fill="#a1b3c2">V3D · NFC · Rust synchronization</text>
+</g>
+<g transform="translate(430 0) scale(1)">
+<rect x="0.5" y="0.5" width="409" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
+<path d="M22 27h18" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#a1b3c2">ARM TRUSTED FIRMWARE</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#ecf4f7">3 merged fixes</text>
+<text  x="22" y="101" font-size="16" fill="#ecf4f7">Checks at the firmware boundary.</text>
+<g transform="translate(22 116) scale(1.0166666666666666)">
+<rect x="2.0" y="24" width="102.0" height="36" rx="5" fill="#0d1117" stroke="#a1b3c2"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="53.0" y="46" font-size="13" fill="#a1b3c2">Caller</text>
+<rect x="129.0" y="24" width="102.0" height="36" rx="5" fill="#0d1117" stroke="#69d9af"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180.0" y="46" font-size="13" fill="#69d9af">EL3</text>
+<path d="M108.0 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="256.0" y="24" width="102.0" height="36" rx="5" fill="#0d1117" stroke="#81c8f5"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="307.0" y="46" font-size="13" fill="#81c8f5">PSCI handler</text>
+<path d="M235.0 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="15" font-size="12" fill="#a1b3c2">Firmware call</text>
+<path d="M48 60v12h47M263 72h45V60" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="76" font-size="12" fill="#69d9af">Caller security flag</text>
+</g>
+<path d="M22 218H388" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<text  x="22" y="242" font-size="14" fill="#a1b3c2">IPI bounds · Caller security flags</text>
+<text  x="22" y="263" font-size="14" fill="#a1b3c2">RMM / LFA failure handling</text>
+</g>
+<g transform="translate(0 300) scale(1)">
+<rect x="0.5" y="0.5" width="409" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
+<path d="M22 27h18" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#a1b3c2">OP-TEE</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#ecf4f7">3 merged fixes</text>
+<text  x="22" y="101" font-size="16" fill="#ecf4f7">Validation in trusted execution.</text>
+<g transform="translate(22 116) scale(1.0166666666666666)">
+<rect x="2.0" y="24" width="102.0" height="36" rx="5" fill="#0d1117" stroke="#a1b3c2"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="53.0" y="46" font-size="13" fill="#a1b3c2">Tag size</text>
+<rect x="129.0" y="24" width="102.0" height="36" rx="5" fill="#0d1117" stroke="#69d9af"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180.0" y="46" font-size="13" fill="#69d9af">Size check</text>
+<path d="M108.0 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="256.0" y="24" width="102.0" height="36" rx="5" fill="#0d1117" stroke="#81c8f5"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="307.0" y="46" font-size="13" fill="#81c8f5">Buffer</text>
+<path d="M235.0 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="15" font-size="12" fill="#a1b3c2">Trusted application loader</text>
+<path d="M180 60v15h39" fill="none" stroke="#efbc73" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="290" y="79" font-size="11" fill="#efbc73">Reject if too large</text>
+</g>
+<path d="M22 218H388" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<text  x="22" y="242" font-size="14" fill="#a1b3c2">TA buffer checks · Pseudo-TA errors</text>
+<text  x="22" y="263" font-size="14" fill="#a1b3c2">Device-tree provider-cell bounds</text>
+</g>
+<g transform="translate(430 300) scale(1)">
+<rect x="0.5" y="0.5" width="409" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
+<path d="M22 27h18" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#a1b3c2">ZEPHYR RTOS</text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="30" fill="#ecf4f7">1 merged fix</text>
+<text  x="22" y="101" font-size="16" fill="#ecf4f7">Getting time right.</text>
+<g transform="translate(22 116) scale(1.0166666666666666)">
+<path d="M6 58H354M12 54v10M36 54v10M60 54v10M84 54v10M108 54v10M132 54v10M156 54v10M180 54v10M204 54v10M228 54v10M252 54v10M276 54v10M300 54v10M324 54v10M348 54v10" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M84 25V66" fill="none" stroke="#81c8f5" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M300 24V66" fill="none" stroke="#efbc73" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path d="M6 51H300V31H354" fill="none" stroke="#69d9af" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="84" y="16" font-size="12" fill="#81c8f5">Now</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="300" y="16" font-size="12" fill="#efbc73">Deadline</text>
+<path d="M84 66v5H300v-5" fill="none" stroke="#a1b3c2" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="192" y="87" font-size="12" fill="#69d9af">Time remaining</text>
+</g>
+<path d="M22 218H388" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
+<text  x="22" y="242" font-size="14" fill="#a1b3c2">POSIX absolute-timer reference time</text>
+<text  x="22" y="263" font-size="14" fill="#a1b3c2">Plus separately credited CVE research</text>
+</g>
 </svg>
