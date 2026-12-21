@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="388" viewBox="0 0 840 388" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>nanoRTOS · Example of preemptive scheduling on Arm Cortex-M4F</title>
-<rect width="840" height="388" rx="2" fill="#161e29"/>
-<text font-family="Consolas,monospace" font-weight="700" x="22" y="33" font-size="13" fill="#5ec9b0">01 / OPERATING SYSTEMS</text>
-<text  font-weight="700" x="22" y="78" font-size="34" fill="#82adda">nanoRTOS</text>
-<text  x="22" y="110" font-size="16" fill="#b1c3d1">I built a real-time kernel from scratch in C for the Arm Cortex-M4F.</text>
+<rect width="840" height="388" rx="12" stroke="#263b46" stroke-width="2" fill="#121f29"/>
+<text font-family="Consolas,monospace" font-weight="700" x="22" y="33" font-size="13" fill="#55d6c2">01 / OPERATING SYSTEMS</text>
+<text  font-weight="700" x="22" y="78" font-size="34" fill="#55d6c2">nanoRTOS</text>
+<text  x="22" y="110" font-size="16" fill="#a8b6c3">I built a real-time kernel from scratch in C for the Arm Cortex-M4F.</text>
 <g transform="translate(177 127) scale(1.35)">
-<text font-family="Consolas,monospace" font-weight="700" x="5" y="14" font-size="11" fill="#b1c3d1">EXAMPLE SCHEDULE</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="213" y="14" font-size="11" fill="#5ec9b0">PendSV switches</text>
-<path d="M153 22v82M273 22v82" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="3 4"/>
-<path d="M60 44H353M60 84H353" fill="none" stroke="#344e68" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="48" font-size="12" fill="#b1c3d1">Task A</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="88" font-size="12" fill="#b1c3d1">Task B</text>
-<rect x="60" y="30" width="92" height="27" rx="5" fill="#0d1117" stroke="#5ec9b0"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="106.0" y="48" font-size="12" fill="#5ec9b0">Running</text>
-<rect x="154" y="70" width="118" height="27" rx="5" fill="#0d1117" stroke="#82adda"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="213.0" y="88" font-size="12" fill="#82adda">Running</text>
-<rect x="274" y="30" width="79" height="27" rx="5" fill="#0d1117" stroke="#5ec9b0"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="313.5" y="48" font-size="12" fill="#5ec9b0">Resume</text>
-<path d="M153 20H273" fill="none" stroke="#5ec9b0" stroke-width="1.6" stroke-dasharray="none"/>
-<path d="M60 112h293l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="127" font-size="12" fill="#b1c3d1">Time</text>
+<text font-family="Consolas,monospace" font-weight="700" x="5" y="14" font-size="11" fill="#a8b6c3">EXAMPLE SCHEDULE</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="213" y="14" font-size="11" fill="#55d6c2">PendSV switches</text>
+<path d="M153 22v82M273 22v82" fill="none" stroke="#a8b6c3" stroke-width="1.6" stroke-dasharray="3 4"/>
+<path d="M60 44H353M60 84H353" fill="none" stroke="#263b46" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="48" font-size="12" fill="#a8b6c3">Task A</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="26" y="88" font-size="12" fill="#a8b6c3">Task B</text>
+<rect x="60" y="30" width="92" height="27" rx="5" fill="#172833" stroke="#55d6c2"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="106.0" y="48" font-size="12" fill="#55d6c2">Running</text>
+<rect x="154" y="70" width="118" height="27" rx="5" fill="#172833" stroke="#55d6c2"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="213.0" y="88" font-size="12" fill="#a8b6c3">Running</text>
+<rect x="274" y="30" width="79" height="27" rx="5" fill="#172833" stroke="#55d6c2"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="313.5" y="48" font-size="12" fill="#55d6c2">Resume</text>
+<path d="M153 20H273" fill="none" stroke="#55d6c2" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M60 112h293l-5 -4m5 4l-5 4" fill="none" stroke="#a8b6c3" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="127" font-size="12" fill="#a8b6c3">Time</text>
 </g>
-<text  x="22" y="338" font-size="15" fill="#b1c3d1">Switch between cooperative and preemptive scheduling at runtime. Inspect task CPU usage and</text>
-<text  x="22" y="360" font-size="15" fill="#b1c3d1">detect circular semaphore waits from the UART shell.</text>
+<text  x="22" y="338" font-size="15" fill="#a8b6c3">Switch between cooperative and preemptive scheduling at runtime. Inspect task CPU usage and</text>
+<text  x="22" y="360" font-size="15" fill="#a8b6c3">detect circular semaphore waits from the UART shell.</text>
 </svg>

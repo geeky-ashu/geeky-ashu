@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>Contributions and security reporting</title>
-<path d="M0 1H840M0 63H840" stroke="#c4d4de"/>
-<text x="140" y="42" text-anchor="middle" font-size="17" fill="#466072"><tspan fill="#086b51" font-size="30" font-weight="700" id="fixes">15</tspan> merged fixes</text>
-<text x="420" y="42" text-anchor="middle" font-size="17" fill="#466072"><tspan fill="#086b51" font-size="30" font-weight="700" id="projects">4</tspan> projects</text>
-<text x="700" y="42" text-anchor="middle" font-size="17" fill="#466072"><tspan fill="#086b51" font-size="30" font-weight="700" id="credit">1</tspan> CVE reporter credit</text>
+<path d="M0 1H840M0 63H840" stroke="#dce5ea"/>
+<text x="140" y="42" text-anchor="middle" font-size="17" fill="#526273"><tspan fill="#8a5b00" font-size="30" font-weight="700" id="fixes">15</tspan> merged fixes</text>
+<text x="420" y="42" text-anchor="middle" font-size="17" fill="#526273"><tspan fill="#8a5b00" font-size="30" font-weight="700" id="projects">4</tspan> projects</text>
+<text x="700" y="42" text-anchor="middle" font-size="17" fill="#526273"><tspan fill="#8a5b00" font-size="30" font-weight="700" id="credit">1</tspan> CVE reporter credit</text>
 </svg>
