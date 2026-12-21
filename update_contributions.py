@@ -64,16 +64,17 @@ def main():
             text = path.read_text()
             for key, phrase in (("fixes", total), ("projects", project_count)):
                 number, caption = phrase.split(" ", 1)
-                text = replace(text, rf'(<tspan [^>]*id="{key}">)\d+</tspan> [^<]+',
-                               rf"\g<1>{number}</tspan> {caption}", path)
+                pattern = rf'(<tspan [^>]*id="{key}">)\d+(</tspan>(?:<tspan [^>]*>)?) [^<]+'
+                text = replace(text, pattern, rf"\g<1>{number}\g<2> {caption}", path)
             updates[path] = text
             path = ART / f"upstream-{layout}{theme}.svg"
             text = replace(path.read_text(), r"<title>[^<]+</title>",
                            f"<title>{description}</title>", path)
             for key, name in PROJECTS.items():
                 label = name.upper()
-                pattern = rf'({label}</text>\s*<text class="count"[^>]*>)[^<]+'
-                text = replace(text, pattern, r"\g<1>" + labels[key], path)
+                number, caption = labels[key].split(" ", 1)
+                pattern = rf'({label}</text>\s*<text class="count"[^>]*>)\d+(<tspan [^>]*>)[^<]+'
+                text = replace(text, pattern, rf"\g<1>{number}\g<2> {caption}", path)
             updates[path] = text
         for key, value in labels.items():
             path = ART / f"{key}-{theme}.svg"

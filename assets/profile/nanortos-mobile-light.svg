@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="445" viewBox="0 0 360 445" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>nanoRTOS · Example of preemptive scheduling on Arm Cortex-M4F</title>
-<rect x="0.5" y="0.5" width="359" height="444" rx="10" fill="#e4f5ee" stroke="#086b51"/>
+<rect width="360" height="445" rx="2" fill="#f3f7fb"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="33" font-size="13" fill="#086b51">01 / OPERATING SYSTEMS</text>
-<text  font-weight="700" x="22" y="78" font-size="34" fill="#152f40">nanoRTOS</text>
+<text  font-weight="700" x="22" y="78" font-size="34" fill="#075f9e">nanoRTOS</text>
 <text  x="22" y="110" font-size="16" fill="#466072">I built a real-time kernel from</text>
 <text  x="22" y="133" font-size="16" fill="#466072">scratch in C for the Arm</text>
 <text  x="22" y="156" font-size="16" fill="#466072">Cortex-M4F.</text>

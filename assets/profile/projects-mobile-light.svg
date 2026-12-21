@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="582" viewBox="0 0 360 582" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>STM32 Bootloader and L1/L2 Cache Simulator</title>
 <g transform="translate(0 0) scale(1)">
-<rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
+<rect width="360" height="282" rx="2" fill="#f3f7fb"/>
+<path d="M0 1H360" stroke="#c4d4de" stroke-width="2"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#086b51">02 / FIRMWARE</text>
-<text  font-weight="700" x="22" y="74" font-size="24" fill="#152f40">STM32 Bootloader</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#075f9e">STM32 Bootloader</text>
 <g transform="translate(22 93) scale(0.8777777777777778)">
 <rect x="3" y="29" width="110" height="37" rx="4" fill="#ffffff" stroke="#086b51"/>
 <rect x="117" y="29" width="240" height="37" rx="4" fill="#ffffff" stroke="#075f9e"/>
@@ -18,9 +19,10 @@
 <text  x="22" y="251" font-size="15" fill="#466072">the application.</text>
 </g>
 <g transform="translate(0 300) scale(1)">
-<rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
+<rect width="360" height="282" rx="2" fill="#f3f7fb"/>
+<path d="M0 1H360" stroke="#c4d4de" stroke-width="2"/>
 <text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#086b51">03 / ARCHITECTURE</text>
-<text  font-weight="700" x="22" y="74" font-size="24" fill="#152f40">L1/L2 Cache Simulator</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#075f9e">L1/L2 Cache Simulator</text>
 <g transform="translate(22 93) scale(0.8777777777777778)">
 <rect x="2.0" y="24" width="70.25" height="36" rx="5" fill="#ffffff" stroke="#466072"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="37.125" y="46" font-size="13" fill="#466072">CPU</text>

@@ -1,15 +1,13 @@
 <p>
 <picture>
+  <source media="(max-width: 1100px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/bring-up-mobile-still.png">
+  <source media="(max-width: 1100px) and (prefers-reduced-motion: reduce)" srcset="assets/profile/bring-up-mobile-light-still.png">
+  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/bring-up-mobile.gif">
+  <source media="(max-width: 1100px)" srcset="assets/profile/bring-up-mobile-light.gif">
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/bring-up-still.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/bring-up-light-still.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/bring-up.gif">
-  <img src="assets/profile/bring-up-light.gif" width="100%" alt="Serial boot lights up the memory traces, security shield and four processor cores. I bring hardware to life. From first silicon to systems at scale.">
-</picture>
-<picture>
-  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-mobile-dark.svg">
-  <source media="(max-width: 1100px)" srcset="assets/profile/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
-  <img src="assets/profile/hero-light.svg" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer · 7+ years. C is the language, Arm is the architecture, and GDB is the therapist.">
+  <img src="assets/profile/bring-up-light.gif" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer · 7+ years. C is the language, Arm is the architecture, and GDB is the therapist. Serial boot lights up the memory traces, security shield and four processor cores. I bring hardware to life. From first silicon to systems at scale.">
 </picture>
 </p>
 
@@ -22,7 +20,7 @@
 </picture>
 </p>
 
-## Upstream Engineering
+## `01 /` Upstream Engineering
 
 Selected work improving correctness and robustness in established systems projects:
 
@@ -75,7 +73,7 @@ Selected work improving correctness and robustness in established systems projec
 
 ---
 
-## Security Research
+## `02 /` Security Research
 
 <p>
 <a href="https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-9x5j-h3rh-x579"><picture>
@@ -100,7 +98,7 @@ Both reports are open as of December 20, 2026.
 
 ---
 
-## Selected Projects
+## `03 /` Selected Projects
 
 <p>
 <a href="https://github.com/geeky-ashu/nanoRTOS"><picture>
@@ -122,16 +120,13 @@ Both reports are open as of December 20, 2026.
 
 **Source code:** [nanoRTOS](https://github.com/geeky-ashu/nanoRTOS) · [STM32 Bootloader](https://github.com/geeky-ashu/Custom_Bootloader) · [L1/L2 Cache Simulator](https://github.com/geeky-ashu/MultiLevel_Cache_Simulator)
 
-## Technical Focus
+## `04 /` Technical Focus
 
-<p>
-<picture>
-  <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/focus-mobile-dark.svg">
-  <source media="(max-width: 1100px)" srcset="assets/profile/focus-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/focus-dark.svg">
-  <img src="assets/profile/focus-light.svg" width="100%" alt="Board bring-up, Arm, bare metal, device drivers, Embedded Linux, RTOS, scheduling, Trusted Firmware-A, OP-TEE and TPM. Languages: C, C++, Python, Assembly. Tools: GDB, Git, QEMU, Yocto.">
-</picture>
-</p>
+**Board bring-up** · Arm · Bare metal · Device drivers<br>
+**Kernels & runtime** · Embedded Linux · RTOS · Scheduling<br>
+**Platform security** · Trusted Firmware-A · OP-TEE · TPM<br>
+**Languages** · C · C++ · Python · Assembly<br>
+**Tools** · GDB · Git · QEMU · Yocto
 
 `geeky-ashu ~ $ ./connect` &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/desaiashutosh) · [Email ↗](mailto:ashutoshdesai993@gmail.com) · [GitHub ↗](https://github.com/geeky-ashu)
 

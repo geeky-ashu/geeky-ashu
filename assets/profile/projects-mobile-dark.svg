@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="582" viewBox="0 0 360 582" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>STM32 Bootloader and L1/L2 Cache Simulator</title>
 <g transform="translate(0 0) scale(1)">
-<rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
-<text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#69d9af">02 / FIRMWARE</text>
-<text  font-weight="700" x="22" y="74" font-size="24" fill="#f0f6fc">STM32 Bootloader</text>
+<rect width="360" height="282" rx="2" fill="#161e29"/>
+<path d="M0 1H360" stroke="#344e68" stroke-width="2"/>
+<text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#5ec9b0">02 / FIRMWARE</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#82adda">STM32 Bootloader</text>
 <g transform="translate(22 93) scale(0.8777777777777778)">
-<rect x="3" y="29" width="110" height="37" rx="4" fill="#0d1117" stroke="#69d9af"/>
-<rect x="117" y="29" width="240" height="37" rx="4" fill="#0d1117" stroke="#79c0ff"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="58" y="52" font-size="12" fill="#69d9af">Bootloader</text>
-<text font-family="Consolas,monospace" text-anchor="middle" x="237" y="52" font-size="12" fill="#79c0ff">Application</text>
+<rect x="3" y="29" width="110" height="37" rx="4" fill="#0d1117" stroke="#5ec9b0"/>
+<rect x="117" y="29" width="240" height="37" rx="4" fill="#0d1117" stroke="#82adda"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="58" y="52" font-size="12" fill="#5ec9b0">Bootloader</text>
+<text font-family="Consolas,monospace" text-anchor="middle" x="237" y="52" font-size="12" fill="#82adda">Application</text>
 <path d="M58 29V13H211v11l-4 -5m4 5l4 -5" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="260" y="17" font-size="12" fill="#b1c3d1">Handoff</text>
 <text font-family="Consolas,monospace" text-anchor="middle" x="74" y="84" font-size="12" fill="#b1c3d1">Flash · not to scale</text>
@@ -18,24 +19,25 @@
 <text  x="22" y="251" font-size="15" fill="#b1c3d1">the application.</text>
 </g>
 <g transform="translate(0 300) scale(1)">
-<rect x="0.5" y="0.5" width="359" height="281" rx="10" fill="#111b24" stroke="#2c404e"/>
-<text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#69d9af">03 / ARCHITECTURE</text>
-<text  font-weight="700" x="22" y="74" font-size="24" fill="#f0f6fc">L1/L2 Cache Simulator</text>
+<rect width="360" height="282" rx="2" fill="#161e29"/>
+<path d="M0 1H360" stroke="#344e68" stroke-width="2"/>
+<text font-family="Consolas,monospace" font-weight="700" x="22" y="34" font-size="13" fill="#5ec9b0">03 / ARCHITECTURE</text>
+<text  font-weight="700" x="22" y="74" font-size="24" fill="#82adda">L1/L2 Cache Simulator</text>
 <g transform="translate(22 93) scale(0.8777777777777778)">
 <rect x="2.0" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#b1c3d1"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="37.125" y="46" font-size="13" fill="#b1c3d1">CPU</text>
-<rect x="97.25" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#69d9af"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="132.375" y="46" font-size="13" fill="#69d9af">L1</text>
+<rect x="97.25" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#5ec9b0"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="132.375" y="46" font-size="13" fill="#5ec9b0">L1</text>
 <path d="M76.25 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
-<rect x="192.5" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#79c0ff"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="227.625" y="46" font-size="13" fill="#79c0ff">L2</text>
+<rect x="192.5" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#82adda"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="227.625" y="46" font-size="13" fill="#82adda">L2</text>
 <path d="M171.5 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
 <rect x="287.75" y="24" width="70.25" height="36" rx="5" fill="#0d1117" stroke="#b1c3d1"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="322.875" y="46" font-size="13" fill="#b1c3d1">RAM</text>
 <path d="M266.75 42h16l-5 -4m5 4l-5 4" fill="none" stroke="#b1c3d1" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" text-anchor="middle" x="180" y="14" font-size="12" fill="#b1c3d1">Read miss path</text>
-<path d="M325 65v9H230M130 74H35v-8l-4 5m4 -5l4 5" fill="none" stroke="#79c0ff" stroke-width="1.6" stroke-dasharray="none"/>
-<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="78" font-size="12" fill="#79c0ff">Data return</text>
+<path d="M325 65v9H230M130 74H35v-8l-4 5m4 -5l4 5" fill="none" stroke="#82adda" stroke-width="1.6" stroke-dasharray="none"/>
+<text font-family="Consolas,monospace" text-anchor="middle" x="180" y="78" font-size="12" fill="#82adda">Data return</text>
 </g>
 <text  x="22" y="207" font-size="15" fill="#b1c3d1">Replay memory traces in C++ to see</text>
 <text  x="22" y="229" font-size="15" fill="#b1c3d1">how block size and associativity</text>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="134" viewBox="0 0 360 134" font-family="Arial,Helvetica,sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="80" viewBox="0 0 360 80" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>Contributions and security reporting</title>
-<rect x="0.5" y="0.5" width="359" height="133" rx="10" fill="#f5f8fa" stroke="#c4d4de"/>
-<text x="180" y="31" text-anchor="middle" font-size="17" fill="#152f40"><tspan fill="#925c00" font-size="20" font-weight="700" id="fixes">15</tspan> merged fixes</text>
-<text x="180" y="69" text-anchor="middle" font-size="17" fill="#152f40"><tspan fill="#925c00" font-size="20" font-weight="700" id="projects">4</tspan> projects</text>
-<text x="180" y="107" text-anchor="middle" font-size="17" fill="#152f40"><tspan fill="#925c00" font-size="20" font-weight="700" id="credit">1</tspan> CVE reporter credit</text>
+<path d="M0 1H360M0 79H360" stroke="#c4d4de"/>
+<text transform="translate(52 34)" text-anchor="middle" font-size="13" fill="#466072"><tspan fill="#086b51" font-size="26" font-weight="700" id="fixes">15</tspan><tspan x="0" dy="22"> merged fixes</tspan></text>
+<text transform="translate(157 34)" text-anchor="middle" font-size="13" fill="#466072"><tspan fill="#086b51" font-size="26" font-weight="700" id="projects">4</tspan><tspan x="0" dy="22"> projects</tspan></text>
+<text transform="translate(284 34)" text-anchor="middle" font-size="13" fill="#466072"><tspan fill="#086b51" font-size="26" font-weight="700" id="credit">1</tspan><tspan x="0" dy="22"> CVE reporter credit</tspan></text>
 </svg>
