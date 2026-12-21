@@ -3,18 +3,18 @@
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-mobile-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/profile/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
-  <img src="assets/profile/hero-light.svg" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer. 7+ years shipping production firmware. Arm, Embedded Linux, RTOS, trusted firmware and platform security.">
+  <img src="assets/profile/hero-light.svg" width="100%" alt="Ashutosh Desai, Firmware &amp; Systems Engineer. 7+ years shipping production firmware. Arm, Embedded Linux, RTOS, trusted firmware and platform security. I bring hardware to life. From first silicon to systems at scale.">
 </picture>
 </p>
 
-I build bootloaders, bring up boards, and debug the places where hardware meets software. **C is the language, Arm is the architecture, and GDB is the therapist.**
+**C is the language, Arm is the architecture, and GDB is the therapist.**
 
 <p>
 <picture>
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/record-mobile-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/profile/record-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/record-dark.svg">
-  <img src="assets/profile/record-light.svg" width="100%" alt="15 merged fixes · 4 upstream projects · 1 CVE reporter credit">
+  <img src="assets/profile/record-light.svg" width="100%" alt="15 merged fixes · 4 projects · 1 CVE reporter credit">
 </picture>
 </p>
 

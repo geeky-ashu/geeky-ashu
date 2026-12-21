@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" font-family="Arial,Helvetica,sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="324" viewBox="0 0 840 324" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>Ashutosh Desai · Firmware and systems engineering</title>
 <rect x="0.5" y="0.5" width="409" height="239" rx="10" fill="#111b24" stroke="#2c404e"/>
 <circle cx="18" cy="18" r="3" fill="#e68a84"/>
@@ -44,5 +44,10 @@
 <path d="M24 169H386" fill="none" stroke="#2c404e" stroke-width="1.6" stroke-dasharray="none"/>
 <text  x="24" y="195" font-size="16" fill="#a1b3c2">Arm · Embedded Linux · RTOS</text>
 <text  x="24" y="221" font-size="16" fill="#a1b3c2">Trusted firmware · Platform security</text>
+</g>
+<g transform="translate(0 260) scale(1)">
+<rect x="0" y="0" width="4" height="62" rx="2" fill="#dc9900" stroke="none"/>
+<text x="18" y="26" font-size="30" font-weight="700" fill="#ecf4f7">I bring hardware to <tspan fill="#ffc349">life.</tspan></text>
+<text  x="18" y="54" font-size="18" fill="#a1b3c2">From first silicon to systems at scale.</text>
 </g>
 </svg>

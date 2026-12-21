@@ -44,7 +44,7 @@ def main():
     counts = read_counts()
     total = merged(sum(counts.values()))
     projects = sum(n > 0 for n in counts.values())
-    project_count = f"{projects} upstream project{'s' if projects != 1 else ''}"
+    project_count = f"{projects} project{'s' if projects != 1 else ''}"
     summary = f"{total} · {project_count}"
     labels = {key: merged(counts[key], key) for key in PROJECTS}
     description = "Upstream engineering: " + "; ".join(
@@ -52,7 +52,7 @@ def main():
     ) + "."
 
     readme = ROOT / "README.md"
-    text = replace(readme.read_text(), r"\d+ merged fix(?:es)? · \d+ upstream projects?",
+    text = replace(readme.read_text(), r"\d+ merged fix(?:es)? · \d+ projects?",
                    summary, readme)
     text = replace(text, r'Upstream engineering: [^"]+(?=">)', description, readme)
     text = replace(text, r"(?<=Explore )\d+ merged fix(?:es)?", total, readme)
@@ -83,7 +83,7 @@ def main():
     for path, content in updates.items():
         if path.read_text() != content:
             path.write_text(content)
-    print(f"{total} across {projects} upstream projects")
+    print(f"{total} across {project_count}")
 
 
 if __name__ == "__main__":
