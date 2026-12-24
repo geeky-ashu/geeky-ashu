@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="80" viewBox="0 0 360 80" font-family="Arial,Helvetica,sans-serif" role="img">
 <title>Contributions and security reporting</title>
 <path d="M0 1H360M0 79H360" stroke="#dce5ea"/>
-<text transform="translate(52 34)" text-anchor="middle" font-size="14" fill="#526273"><tspan fill="#8a5b00" font-size="26" font-weight="700" id="fixes">15</tspan><tspan x="0" dy="22"> merged fixes</tspan></text>
-<text transform="translate(157 34)" text-anchor="middle" font-size="14" fill="#526273"><tspan fill="#8a5b00" font-size="26" font-weight="700" id="projects">4</tspan><tspan x="0" dy="22"> projects</tspan></text>
+<text transform="translate(62 34)" text-anchor="middle" font-size="14" fill="#526273"><tspan fill="#8a5b00" font-size="26" font-weight="700" id="fixes">19</tspan><tspan x="0" dy="22"> merged changes</tspan></text>
+<text transform="translate(157 34)" text-anchor="middle" font-size="14" fill="#526273"><tspan fill="#8a5b00" font-size="26" font-weight="700" id="projects">5</tspan><tspan x="0" dy="22"> projects</tspan></text>
 <text transform="translate(284 34)" text-anchor="middle" font-size="14" fill="#526273"><tspan fill="#8a5b00" font-size="26" font-weight="700" id="credit">1</tspan><tspan x="0" dy="22"> CVE reporter credit</tspan></text>
 </svg>

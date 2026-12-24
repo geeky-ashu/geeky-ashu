@@ -16,7 +16,7 @@
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/record-mobile-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/profile/record-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/record-dark.svg">
-  <img src="assets/profile/record-light.svg" width="100%" alt="15 merged fixes · 4 projects · 1 CVE reporter credit">
+  <img src="assets/profile/record-light.svg" width="100%" alt="19 merged changes · 5 projects · 1 CVE reporter credit">
 </picture>
 </p>
 
@@ -29,14 +29,16 @@ Selected work improving correctness and robustness in established systems projec
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/profile/upstream-mobile-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/profile/upstream-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/upstream-dark.svg">
-  <img src="assets/profile/upstream-light.svg" width="100%" alt="Upstream engineering: Linux kernel, 8 merged commits; Arm Trusted Firmware, 3 merged fixes; OP-TEE, 3 merged fixes; Zephyr RTOS, 1 merged fix.">
+  <img src="assets/profile/upstream-light.svg" width="100%" alt="Upstream engineering: Linux kernel, 8 merged commits; Arm Trusted Firmware, 3 merged fixes; OP-TEE, 3 merged fixes; Zephyr RTOS, 4 merged commits.">
 </picture>
 </p>
+
+**Linux AX.25: 1 merged commit** in [linux-netdev/mod-orphan](https://github.com/linux-netdev/mod-orphan/commit/e653f27001ca2a31a445ee20d9f90be65b85d7e3), separate from Linux mainline.
 
 **Selected fixes:** [Linux](https://github.com/torvalds/linux/commit/55bd5e685bda455b9b50c835f8c8442d52a344a3) · [TF-A](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49795) · [OP-TEE](https://github.com/OP-TEE/optee_os/pull/7774) · [Zephyr](https://github.com/zephyrproject-rtos/zephyr/pull/108357)
 
 <details>
-<summary><strong>Explore 15 merged fixes and additional contributions</strong></summary>
+<summary><strong>Explore 19 merged changes and additional contributions</strong></summary>
 
 ### Linux kernel
 
@@ -49,13 +51,17 @@ Selected work improving correctness and robustness in established systems projec
 - [NFC: validate HCP header bounds](https://github.com/torvalds/linux/commit/f040e590c035bfd9553fe79ee9585caf1b14d67b).
 - [Rust: add must-use annotations to synchronization guards and lock acquisition](https://github.com/torvalds/linux/commit/03e8578813157c74d9f7033bd797b3939f2facd6).
 
+### Linux AX.25
+
+- [Check packet length after removing the AX.25 address header](https://github.com/linux-netdev/mod-orphan/commit/e653f27001ca2a31a445ee20d9f90be65b85d7e3).
+
 ### Arm Trusted Firmware
 
 - [Reject oversized IPI callback counts](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49774).
 - [Propagate the caller security flag to the EEMI PSCI handler](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49795).
 - [Correct RMM initialization return handling and LFA activation failure](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/49806).
 
-**Additional credit, outside the 15 original fixes:**
+**Additional credit, excluded from the total:**
 - Merged backports of the security-flag fix to [LTS v2.12](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/53263) and [LTS v2.14](https://review.trustedfirmware.org/c/TF-A/trusted-firmware-a/+/53241).
 - [LFA component-ID validation](https://github.com/ARM-software/arm-trusted-firmware/commit/3675bd8931c5ac5ef3a598e3afa738e3107d66d6): signed-off contribution; patch authored by Manish V Badarkhe.
 
@@ -67,7 +73,12 @@ Selected work improving correctness and robustness in established systems projec
 
 ### Zephyr RTOS
 
-- [Correct the reference time used by POSIX absolute timers](https://github.com/zephyrproject-rtos/zephyr/pull/108357).
+Merged together in [PR #108357](https://github.com/zephyrproject-rtos/zephyr/pull/108357):
+
+- [Use the correct reference clock for absolute timers](https://github.com/zephyrproject-rtos/zephyr/commit/b980a2146c404902899d52608f0b1f993b71801f).
+- [Make the relative timer duration conversion explicit](https://github.com/zephyrproject-rtos/zephyr/commit/cba1d1a836ac5a34a82394a0d6a633dac20153cd).
+- [Test the reference clock used by absolute timers](https://github.com/zephyrproject-rtos/zephyr/commit/0d88638ded0881734d02bdd19afe0966ae3f0243).
+- [Test for 32-bit truncation in absolute timers](https://github.com/zephyrproject-rtos/zephyr/commit/3dec3802fa1697707e60eec4d542874fc53b84ae).
 
 </details>
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="582" viewBox="0 0 840 582" font-family="Arial,Helvetica,sans-serif" role="img">
-<title>Upstream engineering: Linux kernel, 8 merged commits; Arm Trusted Firmware, 3 merged fixes; OP-TEE, 3 merged fixes; Zephyr RTOS, 1 merged fix.</title>
+<title>Upstream engineering: Linux kernel, 8 merged commits; Arm Trusted Firmware, 3 merged fixes; OP-TEE, 3 merged fixes; Zephyr RTOS, 4 merged commits.</title>
 <g transform="translate(0 0) scale(1)">
 <rect width="410" height="282" rx="12" stroke="#dce5ea" stroke-width="2" fill="#ffffff"/>
 <path d="M22 27h18" fill="none" stroke="#087f75" stroke-width="1.6" stroke-dasharray="none"/>
@@ -83,7 +83,7 @@
 <rect width="410" height="282" rx="12" stroke="#dce5ea" stroke-width="2" fill="#ffffff"/>
 <path d="M22 27h18" fill="none" stroke="#087f75" stroke-width="1.6" stroke-dasharray="none"/>
 <text font-family="Consolas,monospace" font-weight="700" x="50" y="32" font-size="14" fill="#087f75">ZEPHYR RTOS</text>
-<text class="count"  font-weight="700" x="22" y="74" font-size="35" fill="#8a5b00">1<tspan fill="#172433" font-size="23" font-weight="500"> merged fix</tspan></text>
+<text class="count"  font-weight="700" x="22" y="74" font-size="35" fill="#8a5b00">4<tspan fill="#172433" font-size="23" font-weight="500"> merged commits</tspan></text>
 <text  x="22" y="101" font-size="16" fill="#172433">Getting time right.</text>
 <rect x="12" y="112" width="386" height="102" rx="8" fill="#eff5f5"/>
 <g transform="translate(22 116) scale(1.0166666666666666)">
